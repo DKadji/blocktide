@@ -1,14 +1,6 @@
 {
-  "built_at": "2026-12-16T18:44:32Z",
+  "built_at": "2026-12-16T19:03:22Z",
   "sources": {
-    "urlhaus": {
-      "ok": false,
-      "error": "HTTP Error 410: Gone"
-    },
-    "threatfox": {
-      "ok": false,
-      "error": "HTTP Error 410: Gone"
-    },
     "destroylist-primary-active": {
       "ok": true,
       "entries": 129141
@@ -30,15 +22,7 @@
     "dead": 0,
     "custom-duplicate": 0
   },
-  "warnings": [
-    "source urlhaus failed: HTTP Error 410: Gone (its domains are kept for up to 7 days)",
-    "source threatfox failed: HTTP Error 410: Gone (its domains are kept for up to 7 days)"
-  ],
-  "dns": {
-    "checked": 129141,
-    "alive": 125326,
-    "alive_ratio": 0.97
-  },
+  "warnings": [],
   "counts": {
     "domains-full.txt": 100000,
     "domains-lite.txt": 25000,
@@ -49,5 +33,33 @@
     "live_candidates": 129141
   },
   "dropped_examples": {},
-  "changes": {}
+  "changes": {
+    "domains-full.txt": {
+      "previous": 100000,
+      "current": 100000,
+      "added": 0,
+      "removed": 0,
+      "added_sample": [],
+      "removed_sample": [],
+      "size_change_pct": 0.0
+    },
+    "domains-lite.txt": {
+      "previous": 25000,
+      "current": 25000,
+      "added": 0,
+      "removed": 0,
+      "added_sample": [],
+      "removed_sample": [],
+      "size_change_pct": 0.0
+    },
+    "ips.txt": {
+      "previous": 1617,
+      "current": 1617,
+      "added": 0,
+      "removed": 0,
+      "added_sample": [],
+      "removed_sample": [],
+      "size_change_pct": 0.0
+    }
+  }
 }
