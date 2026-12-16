@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-16T18:44:32Z",
+  "sources": {
+    "urlhaus": {
+      "ok": false,
+      "error": "HTTP Error 410: Gone"
+    },
+    "threatfox": {
+      "ok": false,
+      "error": "HTTP Error 410: Gone"
+    },
+    "destroylist-primary-active": {
+      "ok": true,
+      "entries": 129141
+    },
+    "spamhaus-drop-v4": {
+      "ok": true,
+      "entries": 1751
+    },
+    "feodo-recommended": {
+      "ok": true,
+      "entries": 1
+    }
+  },
+  "dropped": {
+    "protected": 0,
+    "parent-of-protected": 0,
+    "inside-protected-subtree": 0,
+    "covered-by-wildcard": 0,
+    "dead": 0,
+    "custom-duplicate": 0
+  },
+  "warnings": [
+    "source urlhaus failed: HTTP Error 410: Gone (its domains are kept for up to 7 days)",
+    "source threatfox failed: HTTP Error 410: Gone (its domains are kept for up to 7 days)"
+  ],
+  "dns": {
+    "checked": 129141,
+    "alive": 125326,
+    "alive_ratio": 0.97
+  },
+  "counts": {
+    "domains-full.txt": 100000,
+    "domains-lite.txt": 25000,
+    "ips.txt": 1617,
+    "wildcards": 0,
+    "custom_domains": 5,
+    "tracked_domains": 129141,
+    "live_candidates": 129141
+  },
+  "dropped_examples": {},
+  "changes": {}
+}
