@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-16T19:03:22Z",
+  "built_at": "2026-12-16T19:14:07Z",
   "sources": {
     "destroylist-primary-active": {
       "ok": true,
@@ -32,6 +32,15 @@
     "tracked_domains": 129141,
     "live_candidates": 129141
   },
+  "derived_files": [
+    "adblock-full.txt",
+    "dnsmasq-full.conf",
+    "domains-full-plain.txt",
+    "domains-lite-plain.txt",
+    "hosts-full.txt",
+    "ips-mikrotik.rsc",
+    "rpz-full.zone"
+  ],
   "dropped_examples": {},
   "changes": {
     "domains-full.txt": {

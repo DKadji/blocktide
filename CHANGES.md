@@ -1,4 +1,4 @@
-# Build 2026-12-16T19:03:22Z
+# Build 2026-12-16T19:14:07Z
 
 - **domains-full.txt**: 100,000 entries
 - **domains-lite.txt**: 25,000 entries
