@@ -176,4 +176,18 @@ Bug reports, new source suggestions and integration guides for more platforms ar
 
 ---
 
-<div align="center"><sub>MIT licensed · Built on GitHub Actions · No credentials on your firewalls</sub></div>
+<div align="center">
+
+<sub>MIT licensed · Built on GitHub Actions · No credentials on your firewalls</sub>
+
+<br/>
+
+*A phishing domain walks into a bar.*<br/>
+*The bartender says, "Sorry, we don't serve your kind here."*<br/>
+*The domain shrugs: "No worries. Give it three days and I won't resolve anyway."*
+
+<br/>
+
+**If you liked this repo, give it a ⭐ … it's free, you geek ❤️**
+
+</div>
