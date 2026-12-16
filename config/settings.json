@@ -1,0 +1,25 @@
+{
+  "tiers": {
+    "full": 100000,
+    "lite": 25000
+  },
+  "hard_cap_entries": 131072,
+  "hard_cap_bytes": 10000000,
+  "max_ip_entries": 20000,
+
+  "_grace": "If a domain disappears from its source (or the source is down), keep it this many days before dropping it.",
+  "source_grace_days": 7,
+
+  "_dns": "Each domain is re-checked at most once per interval; it is excluded after N consecutive failed checks and returns automatically if it resolves again. Resolvers MUST be unfiltered (Quad9 9.9.9.9 or 1.1.1.2 would NXDOMAIN the very domains we list).",
+  "dns_enabled": true,
+  "dns_check_interval_hours": 24,
+  "dns_dead_after_fails": 3,
+  "dns_resolvers": ["1.1.1.1", "8.8.8.8", "9.9.9.10", "1.0.0.1", "8.8.4.4"],
+  "dns_threads": 200,
+  "dns_rate_limit": 1500,
+
+  "_safety": "Build fails (last good files stay published) if an output changes by more than this percent vs the previous run. Override with FORCE=1.",
+  "max_change_pct": 20,
+  "min_domain_entries": 1000,
+  "min_ip_entries": 100
+}

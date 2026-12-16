@@ -1,0 +1,40 @@
+{
+  "_comment": "priority: lower = more important (kept first when trimming to tier limits). format: plain | hosts | spamhaus_ndjson",
+  "domain_sources": [
+    {
+      "name": "urlhaus",
+      "enabled": true,
+      "priority": 1,
+      "format": "hosts",
+      "url": "https://urlhaus.abuse.ch/downloads/hostfile/"
+    },
+    {
+      "name": "threatfox",
+      "enabled": true,
+      "priority": 1,
+      "format": "hosts",
+      "url": "https://threatfox.abuse.ch/downloads/hostfile/"
+    },
+    {
+      "name": "destroylist-primary-active",
+      "enabled": true,
+      "priority": 2,
+      "format": "plain",
+      "url": "https://raw.githubusercontent.com/phishdestroy/destroylist/main/rootlist/formats/primary_active/domains.txt"
+    }
+  ],
+  "ip_sources": [
+    {
+      "name": "spamhaus-drop-v4",
+      "enabled": true,
+      "format": "spamhaus_ndjson",
+      "url": "https://www.spamhaus.org/drop/drop_v4.json"
+    },
+    {
+      "name": "feodo-recommended",
+      "enabled": true,
+      "format": "plain",
+      "url": "https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt"
+    }
+  ]
+}

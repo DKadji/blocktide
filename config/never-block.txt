@@ -1,0 +1,70 @@
+# Domains that must never be blocked. One per line.
+#   example.com     -> protects example.com exactly, and anything that would block it
+#                      (e.g. a wildcard or a parent-domain entry). Subdomains can still be
+#                      listed - use this for hosting platforms abused by phishers
+#                      (evil.github.io stays blockable, github.io itself never is).
+#   *.example.com   -> protects example.com AND every subdomain. Use for your own,
+#                      client and critical vendor infrastructure.
+# A source entry matching a protected domain is silently dropped (logged in report.json).
+# A wildcard in wildcards.txt matching a protected domain FAILS the build.
+
+# --- YOUR OWN + CLIENT DOMAINS: DO NOT PUT THEM HERE ---
+# This file is public. Put your company's and your clients' domains (websites, mail
+# domains, M365 tenant names like contoso.onmicrosoft.com / contoso.sharepoint.com)
+# in the repository secret BT_NEVER_BLOCK instead - same syntax, one per line.
+# Private entries are merged at build time and redacted from logs and reports.
+
+# --- Microsoft 365 / Azure ---
+*.microsoft.com
+*.microsoftonline.com
+*.office.com
+*.office.net
+*.office365.com
+*.outlook.com
+*.live.com
+windows.net               # plain on purpose: *.blob.core.windows.net is heavily abused for phishing
+core.windows.net
+blob.core.windows.net
+*.login.windows.net
+*.windowsupdate.com
+*.azure.com
+azureedge.net             # plain: abused for phishing too
+*.msftauth.net
+*.msauth.net
+*.msocsp.com
+sharepoint.com
+onmicrosoft.com
+
+# --- Security / RMM / vendors in the stack ---
+*.fortinet.com
+*.fortinet.net
+*.fortiguard.com
+*.forticloud.com
+*.n-able.com
+*.sentinelone.net
+*.sentinelone.com
+*.pax8.com
+*.ui.com
+*.grandstream.com
+
+# --- Common business / construction SaaS ---
+*.google.com
+*.googleapis.com
+*.gstatic.com
+gmail.com
+*.apple.com
+*.icloud.com
+*.adobe.com
+*.autodesk.com
+*.bluebeam.com
+*.procore.com
+*.docusign.com
+*.docusign.net
+*.zoom.us
+dropbox.com
+amazonaws.com
+cloudfront.net
+cloudflare.com
+github.com
+github.io
+githubusercontent.com

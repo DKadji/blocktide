@@ -1,0 +1,11 @@
+# Wildcard blocks. One per line, format: *.suffix
+# Each line blocks every subdomain of the suffix and removes all individual
+# entries under it from the output (saves feed space).
+# The build FAILS if a wildcard would match anything in never-block.txt.
+# Before adding a TLD, run a message trace / FortiGate log search for legit traffic.
+#
+# Candidates (uncomment after checking):
+# *.top
+# *.icu
+# *.click
+# *.com.br

@@ -1,0 +1,4 @@
+# Public, generic IP/CIDR entries that must never appear in ips.txt.
+# Your own and your clients' WAN IPs, RMM server, etc. go in the repository secret
+# BT_NEVER_BLOCK_IPS instead (one per line) - never in this public file.
+# The build FAILS if any feed entry overlaps an entry here or in the secret.

@@ -1,0 +1,2 @@
+# Your own IP / CIDR blocks from incidents. One per line, optional note after #.
+# This file is public: keep notes generic (no client names).

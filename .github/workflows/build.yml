@@ -1,0 +1,105 @@
+name: blocktide
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"          # every 6 hours (UTC)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Bypass size/change safety guards (review report first!)"
+        type: boolean
+        default: false
+      no_dns:
+        description: "Skip DNS liveness check"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["config/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blocktide
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+          cache: false
+
+      - name: Install dnsx
+        # TODO: pin to the version printed below after the first successful run
+        run: |
+          go install github.com/projectdiscovery/dnsx/cmd/dnsx@latest
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+          "$(go env GOPATH)/bin/dnsx" -version 2>&1 | tail -1 || true
+
+      - name: Load previous published files and state
+        run: |
+          mkdir -p prev state
+          if git fetch -q origin dist:dist 2>/dev/null; then git archive dist | tar -x -C prev; fi
+          if git fetch -q origin state:state 2>/dev/null; then git archive state | tar -x -C state; fi
+          ls -la prev state
+
+      - name: Build
+        env:
+          FORCE: ${{ inputs.force && '1' || '0' }}
+          BT_NEVER_BLOCK: ${{ secrets.BT_NEVER_BLOCK }}          # private: your + clients' domains
+          BT_NEVER_BLOCK_IPS: ${{ secrets.BT_NEVER_BLOCK_IPS }}  # private: your + clients' WAN IPs
+        run: |
+          ARGS="--config config --out out --prev prev --state-in state/state.json.gz --state-out newstate/state.json.gz"
+          if [ "${{ inputs.no_dns }}" = "true" ]; then ARGS="$ARGS --no-dns"; fi
+          python3 -I scripts/build.py $ARGS
+          cat out/CHANGES.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish to dist branch
+        run: |
+          git config --global user.name  "blocktide-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse -q --verify dist >/dev/null; then
+            git worktree add distwt dist
+          else
+            git worktree add --orphan -b dist distwt
+          fi
+          cp out/domains-full.txt out/domains-lite.txt out/ips.txt out/report.json out/CHANGES.md distwt/
+          cd distwt
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+          else
+            git commit -q -m "build $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin dist
+          fi
+
+      - name: Save state (single force-pushed commit, no history growth)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd newstate
+          git init -q -b state
+          git add state.json.gz
+          git commit -q -m "state $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" state
+
+      - name: Upload report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-build-report
+          path: out/
+          if-no-files-found: ignore

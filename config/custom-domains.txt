@@ -1,0 +1,8 @@
+# Your own blocks from incidents. One domain per line, optional note after #.
+# This file is public: keep notes generic (no client names).
+# Custom entries are always published (top priority, never dropped by the DNS check).
+dockstoregateway.org      # fake software download
+setuppdfsoft.com          # fake PDF tool
+webcrcchecker.com         # fake software download
+websoftwarestore.com      # fake software store
+browsercdn.com            # fake software download
