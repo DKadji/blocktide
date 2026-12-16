@@ -1,0 +1,31 @@
+name: False positive
+description: A legitimate public domain or IP is listed by BlockTide
+title: "[FP] "
+labels: ["false-positive"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Is this your own or a customer's domain?** Don't report it here. This tracker is public.
+        Add it to your fork's private `BT_NEVER_BLOCK` secret instead.
+  - type: input
+    id: indicator
+    attributes:
+      label: Domain or IP
+      placeholder: example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file lists it?
+      options: [domains-full.txt, domains-lite.txt, ips.txt, other / derived format]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it legitimate?
+      description: What the site is, who owns it, and any evidence that it's clean.
+    validations:
+      required: true

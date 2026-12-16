@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Integration guides
+    url: https://github.com/DKadji/blocktide/tree/main/docs/integrations
+    about: Setup steps for FortiGate, Palo Alto, Sophos, Cisco, SonicWall, pfSense/OPNsense, MikroTik, UniFi and DNS resolvers.

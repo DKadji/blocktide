@@ -76,7 +76,8 @@ jobs:
           else
             git worktree add --orphan -b dist distwt
           fi
-          cp out/domains-full.txt out/domains-lite.txt out/ips.txt out/report.json out/CHANGES.md distwt/
+          cp out/*.txt out/*.zone out/*.conf out/*.rsc out/report.json out/CHANGES.md distwt/
+          cp docs/dist-README.md distwt/README.md
           cd distwt
           git add -A
           if git diff --cached --quiet; then

@@ -239,6 +239,43 @@ def save_state(st: dict, path: Path) -> None:
         json.dump(st, f, separators=(",", ":"))
 
 
+# ---------------------------------------------------------------- vendor formats
+
+def derive_formats(tiers: dict, ip_lines: list[str], built_at: str) -> dict[str, str]:
+    """Extra formats for products that can't read the native lists.
+
+    The native domain lists contain '*.suffix' wildcard lines (FortiGate, Palo Alto).
+    Derived files are built from the same, already safety-checked data.
+    """
+    out: dict[str, str] = {}
+    hdr = f"BlockTide {built_at} - https://github.com/DKadji/blocktide"
+    for tier, lines in tiers.items():
+        # no wildcard lines: Cisco, SonicWall, Sophos, anything that rejects '*'
+        out[f"domains-{tier}-plain.txt"] = "\n".join(l for l in lines if not l.startswith("*.")) + "\n"
+    full = tiers["full"]
+    names = [l for l in full if not l.startswith("*.")]
+    wild = [l[2:] for l in full if l.startswith("*.")]
+    # hosts file: Pi-hole, Windows hosts, pfBlockerNG, OPNsense Unbound (wildcards can't be expressed)
+    out["hosts-full.txt"] = f"# {hdr}\n" + "".join(f"0.0.0.0 {d}\n" for d in names)
+    # Adblock syntax: AdGuard Home, Pi-hole v6. ||x^ also blocks every subdomain of x
+    out["adblock-full.txt"] = f"! {hdr}\n" + "".join(f"||{d}^\n" for d in wild + names)
+    # dnsmasq: address=/x/ also matches subdomains
+    out["dnsmasq-full.conf"] = f"# {hdr}\n" + "".join(f"address=/{d}/0.0.0.0\n" for d in wild + names)
+    # RPZ zone: BIND, Unbound, PowerDNS, Knot. CNAME . = NXDOMAIN
+    serial = built_at[:10].replace("-", "") + built_at[11:13]
+    rpz = [f"; {hdr}", "$TTL 300",
+           f"@ IN SOA localhost. hostmaster.localhost. {serial} 3600 600 604800 300", "@ IN NS localhost."]
+    rpz += [f"*.{d} CNAME ." for d in wild]
+    for d in names:
+        rpz += [f"{d} CNAME .", f"*.{d} CNAME ."]
+    out["rpz-full.zone"] = "\n".join(rpz) + "\n"
+    # MikroTik RouterOS import script: /tool fetch + /import
+    rsc = [f"# {hdr}", "/ip firewall address-list remove [find list=blocktide]", "/ip firewall address-list"]
+    rsc += [f"add list=blocktide address={ip}" for ip in ip_lines if ":" not in ip]
+    out["ips-mikrotik.rsc"] = "\n".join(rsc) + "\n"
+    return out
+
+
 # ---------------------------------------------------------------- main build
 
 def build(args) -> int:
@@ -463,7 +500,13 @@ def build(args) -> int:
         tmp = out / (fname + ".tmp")
         tmp.write_text("\n".join(lines) + "\n", encoding="ascii")
         tmp.replace(out / fname)
+    derived = derive_formats(tiers, ip_lines, report["built_at"])
+    for fname, body in derived.items():
+        tmp = out / (fname + ".tmp")
+        tmp.write_text(body, encoding="ascii")
+        tmp.replace(out / fname)
     report["counts"] = {f: len(l) for f, l in outputs.items()}
+    report["derived_files"] = sorted(derived)
     report["counts"]["wildcards"] = len(wildcard_lines)
     report["counts"]["custom_domains"] = len(custom)
     report["counts"]["tracked_domains"] = len(sd)
