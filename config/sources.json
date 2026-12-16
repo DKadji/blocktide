@@ -3,17 +3,19 @@
   "domain_sources": [
     {
       "name": "urlhaus",
-      "enabled": true,
+      "enabled": false,
       "priority": 1,
       "format": "hosts",
-      "url": "https://urlhaus.abuse.ch/downloads/hostfile/"
+      "url": "https://urlhaus.abuse.ch/downloads/hostfile/",
+      "_note": "abuse.ch retired these URLs (HTTP 410) and now requires a free Auth-Key (auth.abuse.ch). Disabled until the key + new export URLs are wired in."
     },
     {
       "name": "threatfox",
-      "enabled": true,
+      "enabled": false,
       "priority": 1,
       "format": "hosts",
-      "url": "https://threatfox.abuse.ch/downloads/hostfile/"
+      "url": "https://threatfox.abuse.ch/downloads/hostfile/",
+      "_note": "abuse.ch retired these URLs (HTTP 410) and now requires a free Auth-Key (auth.abuse.ch). Disabled until the key + new export URLs are wired in."
     },
     {
       "name": "destroylist-primary-active",
