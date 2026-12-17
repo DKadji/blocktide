@@ -1,4 +1,4 @@
-# BlockTide 2026-12-17T13:01:01Z - https://github.com/DKadji/blocktide
+# BlockTide 2026-12-17T22:04:24Z - https://github.com/DKadji/blocktide
 /ip firewall address-list remove [find list=blocktide]
 /ip firewall address-list
 add list=blocktide address=1.10.16.0/20
@@ -23,6 +23,8 @@ add list=blocktide address=5.183.60.0/22
 add list=blocktide address=5.188.236.0/23
 add list=blocktide address=5.230.201.0/24
 add list=blocktide address=5.231.63.0/24
+add list=blocktide address=9.247.19.0/24
+add list=blocktide address=9.247.26.0/24
 add list=blocktide address=14.128.32.0/20
 add list=blocktide address=14.128.48.0/21
 add list=blocktide address=14.152.94.0/24
@@ -182,6 +184,7 @@ add list=blocktide address=45.192.211.0/24
 add list=blocktide address=45.194.92.0/24
 add list=blocktide address=45.197.176.0/22
 add list=blocktide address=45.198.224.0/24
+add list=blocktide address=45.203.216.0/22
 add list=blocktide address=45.221.67.0/24
 add list=blocktide address=45.221.116.0/22
 add list=blocktide address=45.225.135.0/24
@@ -233,6 +236,7 @@ add list=blocktide address=64.250.144.0/20
 add list=blocktide address=65.166.249.0/24
 add list=blocktide address=65.205.64.0/22
 add list=blocktide address=65.216.208.0/21
+add list=blocktide address=66.6.59.0/24
 add list=blocktide address=66.198.225.0/24
 add list=blocktide address=67.219.208.0/20
 add list=blocktide address=69.33.250.0/23
@@ -286,6 +290,7 @@ add list=blocktide address=85.114.120.0/21
 add list=blocktide address=85.121.4.0/24
 add list=blocktide address=85.155.14.0/23
 add list=blocktide address=85.158.149.0/24
+add list=blocktide address=85.193.68.0/23
 add list=blocktide address=85.203.26.0/24
 add list=blocktide address=85.203.46.0/24
 add list=blocktide address=85.208.212.0/22
@@ -728,6 +733,7 @@ add list=blocktide address=153.14.0.0/16
 add list=blocktide address=153.51.160.0/22
 add list=blocktide address=153.93.0.0/16
 add list=blocktide address=154.23.189.0/24
+add list=blocktide address=154.81.32.0/22
 add list=blocktide address=154.85.48.0/21
 add list=blocktide address=154.209.190.0/24
 add list=blocktide address=154.211.12.0/24
@@ -929,6 +935,7 @@ add list=blocktide address=185.192.36.0/22
 add list=blocktide address=185.192.100.0/23
 add list=blocktide address=185.192.103.0/24
 add list=blocktide address=185.197.182.0/24
+add list=blocktide address=185.202.103.0/24
 add list=blocktide address=185.212.240.0/22
 add list=blocktide address=185.215.132.0/22
 add list=blocktide address=185.215.247.0/24
@@ -1067,6 +1074,7 @@ add list=blocktide address=194.26.69.0/24
 add list=blocktide address=194.26.192.0/24
 add list=blocktide address=194.38.20.0/22
 add list=blocktide address=194.41.60.0/23
+add list=blocktide address=194.60.248.0/24
 add list=blocktide address=194.62.244.0/22
 add list=blocktide address=194.85.250.0/24
 add list=blocktide address=194.102.227.0/24
