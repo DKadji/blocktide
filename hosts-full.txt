@@ -1,4 +1,4 @@
-# BlockTide 2026-12-19T17:04:00Z - https://github.com/DKadji/blocktide
+# BlockTide 2026-12-19T21:17:34Z - https://github.com/DKadji/blocktide
 0.0.0.0 browsercdn.com
 0.0.0.0 dockstoregateway.org
 0.0.0.0 setuppdfsoft.com
