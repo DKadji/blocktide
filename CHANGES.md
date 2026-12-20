@@ -1,4 +1,4 @@
-# Build 2026-12-20T17:21:23Z
+# Build 2026-12-20T21:36:36Z
 
 - **domains-full.txt**: 100,000 entries
 - **domains-lite.txt**: 25,000 entries
@@ -6,6 +6,6 @@
 
 | file | prev | now | added | removed |
 |---|---|---|---|---|
-| domains-full.txt | 100,000 | 100,000 | 47 | 47 |
-| domains-lite.txt | 25,000 | 25,000 | 47 | 47 |
+| domains-full.txt | 100,000 | 100,000 | 0 | 0 |
+| domains-lite.txt | 25,000 | 25,000 | 0 | 0 |
 | ips.txt | 1,628 | 1,628 | 0 | 0 |

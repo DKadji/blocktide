@@ -1,6 +1,6 @@
-; BlockTide 2026-12-20T17:21:23Z - https://github.com/DKadji/blocktide
+; BlockTide 2026-12-20T21:36:36Z - https://github.com/DKadji/blocktide
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122017 3600 600 604800 300
+@ IN SOA localhost. hostmaster.localhost. 2026122021 3600 600 604800 300
 @ IN NS localhost.
 browsercdn.com CNAME .
 *.browsercdn.com CNAME .
