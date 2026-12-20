@@ -1,4 +1,4 @@
-# BlockTide 2026-12-20T12:13:25Z - https://github.com/DKadji/blocktide
+# BlockTide 2026-12-20T17:21:23Z - https://github.com/DKadji/blocktide
 0.0.0.0 browsercdn.com
 0.0.0.0 dockstoregateway.org
 0.0.0.0 setuppdfsoft.com
@@ -4434,6 +4434,7 @@
 0.0.0.0 alejandrocoussio.com.ar
 0.0.0.0 alembic-company.com
 0.0.0.0 alenalorans.com
+0.0.0.0 alenasaji.github.io
 0.0.0.0 alenatelegram.cfd
 0.0.0.0 aleoro.com
 0.0.0.0 alephbeautyshop.shop
@@ -4442,7 +4443,6 @@
 0.0.0.0 alert-navyfederal.firebaseapp.com
 0.0.0.0 alert-navyfederal.web.app
 0.0.0.0 alert-variation-631287.framer.app
-0.0.0.0 alert.nortirock.co.uk
 0.0.0.0 alerta-appleid.info
 0.0.0.0 alerta-unitec--unitec-2026.replit.app
 0.0.0.0 alertasobre.live
@@ -4734,7 +4734,6 @@
 0.0.0.0 allocation-soil.com
 0.0.0.0 allocation-spx-6900.com
 0.0.0.0 allocation-squidrouter.info
-0.0.0.0 allocation-standardreserve.xyz
 0.0.0.0 allocation-trenches.com
 0.0.0.0 allocation-uplift.live
 0.0.0.0 allocation-uscr.com
@@ -4868,7 +4867,6 @@
 0.0.0.0 alphapepe.io
 0.0.0.0 alphapgim.online
 0.0.0.0 alpharenewedresources.com
-0.0.0.0 alphashieldearn.com
 0.0.0.0 alphashoppingdock.org
 0.0.0.0 alphasignalengine.com
 0.0.0.0 alphaskullz.pages.dev
@@ -5592,7 +5590,6 @@
 0.0.0.0 amlcheckwallet.com
 0.0.0.0 amlcheker.info
 0.0.0.0 amlcheker.vercel.app
-0.0.0.0 amlclean.app
 0.0.0.0 amlclear.com
 0.0.0.0 amlconnect.app
 0.0.0.0 amlcrypto.info
@@ -5901,6 +5898,7 @@
 0.0.0.0 andaresdelaciencia.com
 0.0.0.0 andaseatshop.shop
 0.0.0.0 andelira.net
+0.0.0.0 andeorgpt.shop
 0.0.0.0 andersonmorais.com
 0.0.0.0 andescapitalgpt.digital
 0.0.0.0 andesitgroup.com
@@ -6332,7 +6330,6 @@
 0.0.0.0 anyone-rewards.live
 0.0.0.0 anyone.market
 0.0.0.0 anyonerewards.live
-0.0.0.0 anyswap.cc
 0.0.0.0 anythinghub.github.io
 0.0.0.0 anythread.shop
 0.0.0.0 anz-internetbanking.blogspot.com
@@ -6700,6 +6697,7 @@
 0.0.0.0 app-defilama-web3.pages.dev
 0.0.0.0 app-dev.fundtrack.tech
 0.0.0.0 app-dev.unscript.ai
+0.0.0.0 app-doc-uphold-en.pages.dev
 0.0.0.0 app-dogeverse-claim.pages.dev
 0.0.0.0 app-dolomite.xyz
 0.0.0.0 app-drop.com
@@ -7088,6 +7086,7 @@
 0.0.0.0 app.hyrprerswap.exchange
 0.0.0.0 app.idos.claims
 0.0.0.0 app.ikeepay.com
+0.0.0.0 app.isbeef.com
 0.0.0.0 app.jpool.finance
 0.0.0.0 app.jupgate.pro
 0.0.0.0 app.jupiter-labs.dev
@@ -7388,6 +7387,7 @@
 0.0.0.0 approvalguard.io
 0.0.0.0 approvals-ostium.com
 0.0.0.0 approve-desktop.wixstudio.com
+0.0.0.0 approve.ad
 0.0.0.0 approved.student-loan.online
 0.0.0.0 approvedexp.com
 0.0.0.0 approvedexperience.com
@@ -10239,6 +10239,7 @@
 0.0.0.0 azuremode.shop
 0.0.0.0 azurenetfiles.net
 0.0.0.0 azurepulse.shop
+0.0.0.0 azureus.es
 0.0.0.0 azureusboutique.shop
 0.0.0.0 azureusstyle.shop
 0.0.0.0 azurewell.shop
@@ -10262,6 +10263,7 @@
 0.0.0.0 azzzgoconty.vercel.app
 0.0.0.0 b-101704.weeblysite.com
 0.0.0.0 b-buc.it
+0.0.0.0 b-enqi.fi
 0.0.0.0 b-games.win
 0.0.0.0 b-group.trade
 0.0.0.0 b-intimcity.com
@@ -11344,6 +11346,7 @@
 0.0.0.0 baseleycommunity.com
 0.0.0.0 baselogin-coinbase.pages.dev
 0.0.0.0 baseloopz.xyz
+0.0.0.0 baselwatchstyle.shop
 0.0.0.0 basely.org
 0.0.0.0 basemigration.netlify.app
 0.0.0.0 basenextfocus.sbs
@@ -11744,6 +11747,7 @@
 0.0.0.0 bearmobiles.com
 0.0.0.0 bearonpole.com
 0.0.0.0 bearpawshop.shop
+0.0.0.0 beartrailhq.shop
 0.0.0.0 bearxrpl.app
 0.0.0.0 beast-nitro.com
 0.0.0.0 beast-reward.com
@@ -13929,6 +13933,7 @@
 0.0.0.0 biyooy.com
 0.0.0.0 biz-coin.com
 0.0.0.0 biz-connct.acidit.net
+0.0.0.0 bizaedit.shop
 0.0.0.0 bizalomtradex.org
 0.0.0.0 bizmart.pro
 0.0.0.0 biznes-brackets.lovable.app
@@ -15001,7 +15006,6 @@
 0.0.0.0 boldmeritholden.net
 0.0.0.0 boldmintz.net
 0.0.0.0 boldmintz.shop
-0.0.0.0 boldmotion.shop
 0.0.0.0 boldnova.shop
 0.0.0.0 boldonwares.com
 0.0.0.0 boldreckonavence.click
@@ -16175,7 +16179,6 @@
 0.0.0.0 bro-cas.com
 0.0.0.0 broad-lime-4bcmm0j9-dps6c1e93utl.edgeone.dev
 0.0.0.0 broad-points-251798.framer.app
-0.0.0.0 broad-returnifery.com
 0.0.0.0 broad-returnifery.pro
 0.0.0.0 broad-trust-358391.framer.app
 0.0.0.0 broadatt-10.weeblysite.com
@@ -16746,6 +16749,7 @@
 0.0.0.0 build-extnension-coinbse.pages.dev
 0.0.0.0 buildabearofficial.shop
 0.0.0.0 buildacampervan.com
+0.0.0.0 builderdeckexpo.com
 0.0.0.0 buildernode.org
 0.0.0.0 buildersmerchantstore.shop
 0.0.0.0 buildhaven.shop
@@ -17021,6 +17025,7 @@
 0.0.0.0 buyabelfragrance.shop
 0.0.0.0 buyacademymuseumstore.shop
 0.0.0.0 buyagentnateur.shop
+0.0.0.0 buyahref.com
 0.0.0.0 buyaircoin.info
 0.0.0.0 buyalanwatts.shop
 0.0.0.0 buyalcova.shop
@@ -17035,7 +17040,6 @@
 0.0.0.0 buyalmosthome.shop
 0.0.0.0 buyaltonindustries.shop
 0.0.0.0 buyalwansolar.shop
-0.0.0.0 buyamericangirl.shop
 0.0.0.0 buyamericanstandard.shop
 0.0.0.0 buyamericanuncle.shop
 0.0.0.0 buyampere.shop
@@ -17290,7 +17294,6 @@
 0.0.0.0 buygoodiebox.shop
 0.0.0.0 buygraphiquedefrance.shop
 0.0.0.0 buygreenelephantglobal.shop
-0.0.0.0 buygreenice.shop
 0.0.0.0 buygreenpan.shop
 0.0.0.0 buygreensborogargoyles.shop
 0.0.0.0 buygrenzgaenger.shop
@@ -17500,7 +17503,6 @@
 0.0.0.0 buzonincio365ltg.iceiy.com
 0.0.0.0 buzzcuan.id
 0.0.0.0 buzzware.org
-0.0.0.0 buzzyroom.com
 0.0.0.0 bv7ghbv.christmas
 0.0.0.0 bv7ghbv.pics
 0.0.0.0 bv8vn.com
@@ -17809,7 +17811,6 @@
 0.0.0.0 caixabank.support
 0.0.0.0 caixacheio.com.br
 0.0.0.0 caixadeafetocestas.com.br
-0.0.0.0 caixadirecta-sinal.com
 0.0.0.0 caixafechada.online
 0.0.0.0 caixageral.com
 0.0.0.0 caixageralrelatar.com
@@ -19361,7 +19362,6 @@
 0.0.0.0 chaoonsolana-drainer.pages.dev
 0.0.0.0 chaos.omeganetwork.co
 0.0.0.0 chaossnail.com
-0.0.0.0 chapadacreditovor-br.net
 0.0.0.0 char03les.github.io
 0.0.0.0 charater-ai-review.com
 0.0.0.0 chargebacktools.net
@@ -20766,13 +20766,13 @@
 0.0.0.0 clanxa.com
 0.0.0.0 claptonfc.info
 0.0.0.0 clara-contalia.cc
-0.0.0.0 clara-contalia.org
 0.0.0.0 claracontalia.net
 0.0.0.0 clarafianzumbre.net
 0.0.0.0 clarafondancia.com
 0.0.0.0 claraktivsted.digital
 0.0.0.0 claramedralorioinsights.com
 0.0.0.0 claramonvexa-soft.com
+0.0.0.0 claraperclara.innovation-technology.eu
 0.0.0.0 claraperclara.it
 0.0.0.0 clarapreciaduria.com
 0.0.0.0 clararendomia.com
@@ -20882,7 +20882,6 @@
 0.0.0.0 clear-randike-c25450g.vercel.app
 0.0.0.0 clearassetbury-ai.fyi
 0.0.0.0 clearassetbury.pro
-0.0.0.0 clearbet.nl
 0.0.0.0 clearbondwarence.net
 0.0.0.0 clearforge.tech
 0.0.0.0 cleargwacellp.github.io
@@ -21198,6 +21197,7 @@
 0.0.0.0 cloverpot.net
 0.0.0.0 clovtex.com
 0.0.0.0 clovx.live
+0.0.0.0 clowild.org
 0.0.0.0 cloycenterpay.onrender.com
 0.0.0.0 clozer.io
 0.0.0.0 clrnetherllands.com
@@ -22843,7 +22843,6 @@
 0.0.0.0 com-supportchat.live
 0.0.0.0 com-tact.nl
 0.0.0.0 com-tax.live
-0.0.0.0 com-ticket.us
 0.0.0.0 com-trezr-brdge.pages.dev
 0.0.0.0 com-uphold-login-eng.pages.dev
 0.0.0.0 com-us-ledgr-strt.pages.dev
@@ -22938,6 +22937,7 @@
 0.0.0.0 coming-desktop.wixstudio.com
 0.0.0.0 comledger-start.apper.so
 0.0.0.0 comledgerr.wixstudio.com
+0.0.0.0 comledgers-liv-dekstop.pages.dev
 0.0.0.0 comledgrr.wixstudio.com
 0.0.0.0 comlogincryp.webflow.io
 0.0.0.0 comm-ledger-access-us.pages.dev
@@ -23764,9 +23764,6 @@
 0.0.0.0 corventials.com
 0.0.0.0 corvessantcapital.digital
 0.0.0.0 corvidaeenterprisesinc.com
-0.0.0.0 corvidventures-de.net
-0.0.0.0 corvidventures-de.org
-0.0.0.0 corvidventures-de.pro
 0.0.0.0 corvinepatrimaux.com
 0.0.0.0 corvis.co.uk
 0.0.0.0 corvusintelligence.digital
@@ -23906,6 +23903,7 @@
 0.0.0.0 cpm-mza.com.ar
 0.0.0.0 cppintermediacontrolpanellienttp.weebly.com
 0.0.0.0 cpplang.com
+0.0.0.0 cprojetc-oney0125.firebaseapp.com
 0.0.0.0 cps-zoom.com
 0.0.0.0 cptn.vercel.app
 0.0.0.0 cpw.fi
@@ -24086,6 +24084,7 @@
 0.0.0.0 creditpon.com
 0.0.0.0 creditrelieffinance.info
 0.0.0.0 creditscitize.com
+0.0.0.0 creditunion-authority.org
 0.0.0.0 creditunion-gp.live
 0.0.0.0 crediunion1alaska.web.app
 0.0.0.0 credonexia-it.com
@@ -27914,7 +27913,6 @@
 0.0.0.0 discord.xfhd.net
 0.0.0.0 discordbot.app
 0.0.0.0 discordclone-smoky.vercel.app
-0.0.0.0 discorddota.com
 0.0.0.0 discordinc.netlify.app
 0.0.0.0 discordloginfornitro.netlify.app
 0.0.0.0 discordverifys.netlify.app
@@ -28975,7 +28973,6 @@
 0.0.0.0 drakera.com
 0.0.0.0 drakerewards.com
 0.0.0.0 drakeskin.com
-0.0.0.0 drakevia.com
 0.0.0.0 drakewave.com
 0.0.0.0 drakexstake.com
 0.0.0.0 drakyx.com
@@ -31790,6 +31787,7 @@
 0.0.0.0 enthusiastic-deliberate-458055.framer.app
 0.0.0.0 enthusiastic-impact-434193.framer.app
 0.0.0.0 entiicsd.vercel.app
+0.0.0.0 entire-luxury-363070.framer.app
 0.0.0.0 entitled-gold-zknlkg5t-dpk06wan9fp1.edgeone.dev
 0.0.0.0 entomfenom.rest
 0.0.0.0 entr-exods-en.pages.dev
@@ -31855,7 +31853,6 @@
 0.0.0.0 eobuwieonlinesalepl.com
 0.0.0.0 eodus-wab.pages.dev
 0.0.0.0 eoeedj.vercel.app
-0.0.0.0 eok-okx.com.cn
 0.0.0.0 eomox.com
 0.0.0.0 eon-ledjer-com-strt.pages.dev
 0.0.0.0 eonecoin.com
@@ -31889,6 +31886,7 @@
 0.0.0.0 ephraimabiojiega.wixstudio.com
 0.0.0.0 epibucketdata.s3.amazonaws.com
 0.0.0.0 epic-drop.net
+0.0.0.0 epic-launch.com
 0.0.0.0 epic-lotemax-01.com
 0.0.0.0 epic-treasury.com
 0.0.0.0 epic-up.com
@@ -34702,7 +34700,6 @@
 0.0.0.0 feenox.com
 0.0.0.0 fees.claimed.network
 0.0.0.0 feesaver.com
-0.0.0.0 feesupdates26.sbs
 0.0.0.0 feet-clasp.shop
 0.0.0.0 feewebs.org
 0.0.0.0 feexcas.com
@@ -34931,6 +34928,7 @@
 0.0.0.0 fibercom-laboratory.com
 0.0.0.0 fiberspeedsquad.com
 0.0.0.0 fibnjklhuoirta.web.app
+0.0.0.0 fibnlmouze.web.app
 0.0.0.0 ficfahecheap.lovable.app
 0.0.0.0 ficohsahnseguro.vercel.app
 0.0.0.0 ficos.com.br
@@ -35880,6 +35878,7 @@
 0.0.0.0 folksfinance.org
 0.0.0.0 folksfinances.com
 0.0.0.0 follow-bridge.wixstudio.com
+0.0.0.0 follow-desktop.wixstudio.com
 0.0.0.0 follow-fp.online
 0.0.0.0 follow-up-ledger-site.pages.dev
 0.0.0.0 followers-increase-instagram.blogspot.com
@@ -38277,6 +38276,7 @@
 0.0.0.0 ghklweb.ru
 0.0.0.0 ghlcrm.us
 0.0.0.0 gho-reward.com
+0.0.0.0 ghoshsamrat.github.io
 0.0.0.0 ghost-as.sitepulse.com.br
 0.0.0.0 ghost-wallet.pages.dev
 0.0.0.0 ghost32-bifrost.netlify.app
@@ -39730,7 +39730,6 @@
 0.0.0.0 gs-solucoes.baseportal.io
 0.0.0.0 gs.opdhxe.com
 0.0.0.0 gsantos-ob.github.io
-0.0.0.0 gsbauwu1hsa.legalaro.com
 0.0.0.0 gscasino.casino
 0.0.0.0 gsdgsdgsdg.pages.dev
 0.0.0.0 gsdidhbhoujkg.github.io
@@ -41383,7 +41382,6 @@
 0.0.0.0 hoanux.com
 0.0.0.0 hobby-500-claim.lovable.app
 0.0.0.0 hocaso.com
-0.0.0.0 hochpotenzielle-aktien.com
 0.0.0.0 hochpotenzielle-aktien.pro
 0.0.0.0 hochwertigescrystalmethkaufen.com
 0.0.0.0 hockeytalkontario.ca
@@ -42223,7 +42221,6 @@
 0.0.0.0 housepaintersfortlauderdale.com
 0.0.0.0 housing-aj5.pages.dev
 0.0.0.0 housingtour-ease-xo.com
-0.0.0.0 houstontacolover.com
 0.0.0.0 houzax.com
 0.0.0.0 hovexplay.com
 0.0.0.0 how-fast-is-kraken-customer-service.webflow.io
@@ -45024,7 +45021,6 @@
 0.0.0.0 issuefix.pages.dev
 0.0.0.0 isswarrajgopee.com
 0.0.0.0 istado.com
-0.0.0.0 istake.us
 0.0.0.0 istanbulbahis-yenigiris1.vip
 0.0.0.0 istardust.io
 0.0.0.0 istart-ledgrcom.pages.dev
@@ -45409,7 +45405,6 @@
 0.0.0.0 jakxwo-x4hmh1og.vercel.app
 0.0.0.0 jalebinspice.com
 0.0.0.0 jalicorp.com
-0.0.0.0 jalink.top
 0.0.0.0 jalwagamespro.ec.cc
 0.0.0.0 jam-chain.io
 0.0.0.0 jam-protocol.io
@@ -45654,6 +45649,7 @@
 0.0.0.0 jfaquinopando.github.io
 0.0.0.0 jfd0jfdf.rurzokerze.workers.dev
 0.0.0.0 jfdf.rurzokerze.workers.dev
+0.0.0.0 jfhdgsbfvkjhbghn-dpgmzktm6lx5.edgeone.dev
 0.0.0.0 jflkp.csb.app
 0.0.0.0 jfr5bpzgobk-vronz98plsi-4e5f7a-fyn3t.pages.dev
 0.0.0.0 jgdentallab.com
@@ -46210,6 +46206,7 @@
 0.0.0.0 jup-rewards.vercel.app
 0.0.0.0 jup-s3.pro
 0.0.0.0 jup-stakers.vercel.app
+0.0.0.0 jup-v3.pages.dev
 0.0.0.0 jup-wallet.web.app
 0.0.0.0 jup-wet-drop.top
 0.0.0.0 jup-whitelist-test.vercel.app
@@ -46654,6 +46651,7 @@
 0.0.0.0 karakhan.eu
 0.0.0.0 karakresolves.pages.dev
 0.0.0.0 karakueiuionloghin.gitbook.io
+0.0.0.0 karamanozsahin.com
 0.0.0.0 karambwan.com
 0.0.0.0 karamut.com
 0.0.0.0 karan11-chidar.github.io
@@ -46817,7 +46815,6 @@
 0.0.0.0 ke-mehserle-eider.pages.dev
 0.0.0.0 kea47.at
 0.0.0.0 keanubet.click
-0.0.0.0 keanubet.com
 0.0.0.0 keaskrnlogin.wordpress.com
 0.0.0.0 keawaesa.cfd
 0.0.0.0 kecoinilogin.webflow.io
@@ -56054,7 +56051,6 @@
 0.0.0.0 maxwru.club
 0.0.0.0 maxxgmk.myshopify.com
 0.0.0.0 maxxxvie.net
-0.0.0.0 maya-protocol.net
 0.0.0.0 maya-solana.entrance-cryptolist.com
 0.0.0.0 maya.ph
 0.0.0.0 mayalucrezante-es.fyi
@@ -58571,6 +58567,7 @@
 0.0.0.0 mithun9661.github.io
 0.0.0.0 mititatopomunuma.life
 0.0.0.0 mitolyn-up.com
+0.0.0.0 mitosis-webb.pages.dev
 0.0.0.0 mitosisfi.pro
 0.0.0.0 mitrabisnis.co
 0.0.0.0 mitradem.com
@@ -58648,6 +58645,7 @@
 0.0.0.0 mkgpt524kf-bcfzwpdr-4q1h5c-vn644c.pages.dev
 0.0.0.0 mkh.iax.mybluehost.me
 0.0.0.0 mkrjb04nhwu-pldwffynt-5d2e8f-vzk96a.pages.dev
+0.0.0.0 mkrwaves.pages.dev
 0.0.0.0 mksports-yahoo.com.cn
 0.0.0.0 ml-facebook.blogspot.com
 0.0.0.0 mlakratoptrade.com
@@ -62633,7 +62631,6 @@
 0.0.0.0 norainbet-com-3ec55baace.pages.dev
 0.0.0.0 norainbet.com
 0.0.0.0 norakhemis.com
-0.0.0.0 norakhemis.org
 0.0.0.0 noramusic.pro
 0.0.0.0 noraqay.io
 0.0.0.0 noratradecanada.digital
@@ -65700,6 +65697,7 @@
 0.0.0.0 parik24.modnalady.com.ua
 0.0.0.0 parik24.ro
 0.0.0.0 parik24.school27.ks.ua
+0.0.0.0 parik24.sk
 0.0.0.0 parik24.ugcc-stk.km.ua
 0.0.0.0 parik24casino-bk.co.ua
 0.0.0.0 parik24casino-ua.co.ua
@@ -66506,6 +66504,7 @@
 0.0.0.0 phantam.xyz
 0.0.0.0 phantamullatex.gitbook.io
 0.0.0.0 phantaom.pages.dev
+0.0.0.0 phantasm-wheels.com
 0.0.0.0 phantianwallet.webflow.io
 0.0.0.0 phantm-nvwallet.pages.dev
 0.0.0.0 phantmmm-wallet.webflow.io
@@ -66897,7 +66896,6 @@
 0.0.0.0 pibrowser-activation.pages.dev
 0.0.0.0 picashow.net.in
 0.0.0.0 picassoapp.su
-0.0.0.0 picassoplay.com
 0.0.0.0 piccoquotaldenza.com
 0.0.0.0 pichincha-credit-portal.lovable.app
 0.0.0.0 pichincha-creditbienvenido-s.lovable.app
@@ -67150,7 +67148,6 @@
 0.0.0.0 pl-poctzasd.weebly.com
 0.0.0.0 pl-rainbet.com
 0.0.0.0 pl-tikitfemani.rest
-0.0.0.0 pl-trezorzyskatnik.com
 0.0.0.0 pl-venezia.shop
 0.0.0.0 pl-xaman.vip
 0.0.0.0 pl.skol1mgra.life
@@ -67432,6 +67429,7 @@
 0.0.0.0 pmkoookmpp.pages.dev
 0.0.0.0 pmlee.com
 0.0.0.0 pmtalent.team
+0.0.0.0 pmz-capital-4iy.pages.dev
 0.0.0.0 pnaf.click
 0.0.0.0 pnbahiadecadiz.es
 0.0.0.0 pncverify.pagekite.me
@@ -67545,7 +67543,6 @@
 0.0.0.0 pokipresale.pages.dev
 0.0.0.0 poko.bet
 0.0.0.0 pokobet.games
-0.0.0.0 pokoplay.com
 0.0.0.0 pokups.com
 0.0.0.0 pol-ymarket.github.io
 0.0.0.0 polamarket.com
@@ -68329,6 +68326,7 @@
 0.0.0.0 potassiumexecutor.app
 0.0.0.0 potawin.com
 0.0.0.0 potblaster.com
+0.0.0.0 potential-actions-521111.framer.app
 0.0.0.0 potential-answers-818355.framer.app
 0.0.0.0 potionalpha.com
 0.0.0.0 potok-cash.tech
@@ -69059,7 +69057,6 @@
 0.0.0.0 project8207560.tilda.ws
 0.0.0.0 projectbotsecurefact.pages.dev
 0.0.0.0 projectdefence.moy.su
-0.0.0.0 projectdocs.d3f7j23too91l5.amplifyapp.com
 0.0.0.0 projectdrop-37v.pages.dev
 0.0.0.0 projectedgeglobal.com
 0.0.0.0 projectfile.ghost.io
@@ -69336,8 +69333,6 @@
 0.0.0.0 protreasureminingtrade.com
 0.0.0.0 prottoy05.github.io
 0.0.0.0 proue-walorion.cloud
-0.0.0.0 proue-walorion.com
-0.0.0.0 proue-walorion.net
 0.0.0.0 proveedoresdeobra.com
 0.0.0.0 provenancefdn.com
 0.0.0.0 provenfinancebanking.com
@@ -69948,6 +69943,7 @@
 0.0.0.0 pumpfun.run
 0.0.0.0 pumpfun.solto.cc
 0.0.0.0 pumpfun.today
+0.0.0.0 pumpfun.uno
 0.0.0.0 pumpfunairdrop-9ph.pages.dev
 0.0.0.0 pumpfunairdrop.live
 0.0.0.0 pumpfunairdrop.online
@@ -70267,6 +70263,7 @@
 0.0.0.0 qfsassetsvault.com
 0.0.0.0 qfsbeta.com
 0.0.0.0 qfsglobal-ledger.com
+0.0.0.0 qfsglobalsecurevaultledger.com
 0.0.0.0 qfsglobalweb3.com
 0.0.0.0 qfsglobe.com
 0.0.0.0 qfsledger-vault.org
@@ -73234,6 +73231,7 @@
 0.0.0.0 riyamodi0727-commits.github.io
 0.0.0.0 riyasanodariya777.github.io
 0.0.0.0 riyaziya34.github.io
+0.0.0.0 riza88.org
 0.0.0.0 rizecas.com
 0.0.0.0 rizetronescort.com
 0.0.0.0 rizveco.click
@@ -73794,6 +73792,7 @@
 0.0.0.0 root-sol.pages.dev
 0.0.0.0 root-xyz-isme-claim.pages.dev
 0.0.0.0 rootmixer.com
+0.0.0.0 rootstock-verify.pages.dev
 0.0.0.0 rootxcode.com
 0.0.0.0 roplx-new.blogspot.com
 0.0.0.0 roproxy.xyz
@@ -75178,6 +75177,7 @@
 0.0.0.0 scorecapadvisory.com
 0.0.0.0 scorecapapp.com
 0.0.0.0 scorecapassist.com
+0.0.0.0 scorecapassociates.com
 0.0.0.0 scorecapbridge.com
 0.0.0.0 scorecapcentral.com
 0.0.0.0 scorecapcloud.com
@@ -77704,7 +77704,6 @@
 0.0.0.0 slideavonex.com
 0.0.0.0 slideavonex400-es.fyi
 0.0.0.0 slideaxid600.shop
-0.0.0.0 slideciprohub-software.sbs
 0.0.0.0 slideevexneo.click
 0.0.0.0 slidefinlidex.com
 0.0.0.0 slidefinlidex.live
@@ -78336,7 +78335,6 @@
 0.0.0.0 snivelo.com
 0.0.0.0 snkmarine.biz
 0.0.0.0 snnes.com
-0.0.0.0 snoopdbet.com
 0.0.0.0 snoopx.us
 0.0.0.0 snoozyvera.shop
 0.0.0.0 snorterbotclaim.pages.dev
@@ -78537,6 +78535,7 @@
 0.0.0.0 solairdrops-df.netlify.app
 0.0.0.0 solairdrops-dj.netlify.app
 0.0.0.0 solairdrops-eb.netlify.app
+0.0.0.0 solairdrops-ec.netlify.app
 0.0.0.0 solairdrops-em.netlify.app
 0.0.0.0 solairdrops-eo.netlify.app
 0.0.0.0 solairdrops-ex.netlify.app
@@ -79897,7 +79896,6 @@
 0.0.0.0 spinxbit.com
 0.0.0.0 spinxboss.com
 0.0.0.0 spinxboss.net
-0.0.0.0 spinzo.win
 0.0.0.0 spinzola.com
 0.0.0.0 spinzorix.com
 0.0.0.0 spinzr.com
@@ -83180,6 +83178,7 @@
 0.0.0.0 supported-crypto-ledger.pages.dev
 0.0.0.0 supportefootball2026.blogspot.com
 0.0.0.0 supporten-ledge.pages.dev
+0.0.0.0 supporthelp.ghost.io
 0.0.0.0 supportinglist.forum
 0.0.0.0 supportioko-commits.github.io
 0.0.0.0 supportive-live--en.pages.dev
@@ -83781,9 +83780,11 @@
 0.0.0.0 syndicate24-2.biz
 0.0.0.0 syndicatov.com
 0.0.0.0 syndycate24.biz
+0.0.0.0 synenet.site
 0.0.0.0 synergiecapital.pro
 0.0.0.0 synergisticfitlifecom.s3.us-east-2.amazonaws.com
 0.0.0.0 synergy-chainlink.github.io
+0.0.0.0 synergyinterlinks.com
 0.0.0.0 synergytowers.kz
 0.0.0.0 synetiq.ciamlogin.com
 0.0.0.0 synfutures-dex.org
@@ -86040,7 +86041,6 @@
 0.0.0.0 topupday.net.ng
 0.0.0.0 topusaseo.com
 0.0.0.0 topusd.top
-0.0.0.0 topviewltd.com
 0.0.0.0 topwealthtrading.com
 0.0.0.0 tor-bgc.pages.dev
 0.0.0.0 tor-ssylka.kraken-marketplace-ssylka.help
@@ -86956,6 +86956,7 @@
 0.0.0.0 trezioosrt.wixstudio.com
 0.0.0.0 trezioristartse.wixstudio.com
 0.0.0.0 trezioriyewdfzoriustrt.webflow.io
+0.0.0.0 treziosstart.wixsite.com
 0.0.0.0 treziostaart.wixstudio.com
 0.0.0.0 treziostarrt.wixstudio.com
 0.0.0.0 treziostart-cloud-faq.framer.ai
@@ -87232,6 +87233,7 @@
 0.0.0.0 trezordrainer.pages.dev
 0.0.0.0 trezore-started-get.webflow.io
 0.0.0.0 trezoregroup.com
+0.0.0.0 trezorephuntatec.shop
 0.0.0.0 trezoreqsostart.gitbook.io
 0.0.0.0 trezorewaletz.webflow.io
 0.0.0.0 trezorft.gitbook.io
@@ -87541,6 +87543,7 @@
 0.0.0.0 tripscans.online
 0.0.0.0 tripscanstudio.com
 0.0.0.0 tripscantrevel.com
+0.0.0.0 tripskans.cc
 0.0.0.0 triptirp24.biz
 0.0.0.0 triptri24.biz
 0.0.0.0 triptrip777.biz
@@ -87618,7 +87621,6 @@
 0.0.0.0 tron-drop.com
 0.0.0.0 tron-ems.lv
 0.0.0.0 tron-energy-save.pro
-0.0.0.0 tron-exchange.net
 0.0.0.0 tron-guard.com
 0.0.0.0 tron-impact.org
 0.0.0.0 tron-link.icu
@@ -88797,7 +88799,6 @@
 0.0.0.0 turtlerewards.icu
 0.0.0.0 turuq-almustaqbal.com
 0.0.0.0 tuscolatractorequipments.com
-0.0.0.0 tusdswaps.com
 0.0.0.0 tuse-theta.vercel.app
 0.0.0.0 tusewin.one
 0.0.0.0 tushararaut.github.io
@@ -89126,7 +89127,6 @@
 0.0.0.0 udarla.com
 0.0.0.0 uday-raj-gupta.github.io
 0.0.0.0 udenrofus-casinoer.com
-0.0.0.0 udev.informedgreetings.com
 0.0.0.0 udex.entrance-cryptolist.com
 0.0.0.0 udhay22r.github.io
 0.0.0.0 udhayarraj619-art.github.io
@@ -89268,7 +89268,6 @@
 0.0.0.0 ultralightaircraftparts.com
 0.0.0.0 ultramegaslots.com
 0.0.0.0 ultraneural-smartsystem.web.app
-0.0.0.0 ultraprofitsfx.live
 0.0.0.0 ultraprosavers.online
 0.0.0.0 ultraquantumsecure.pages.dev
 0.0.0.0 ultrascaliingsolana.pages.dev
@@ -89948,6 +89947,7 @@
 0.0.0.0 uphold-login-docs.created.app
 0.0.0.0 uphold-login-een.pages.dev
 0.0.0.0 uphold-login-en.blogspot.al
+0.0.0.0 uphold-login-en.blogspot.ba
 0.0.0.0 uphold-login-en.blogspot.in
 0.0.0.0 uphold-login-en.blogspot.mx
 0.0.0.0 uphold-login-en.blogspot.pt
@@ -91309,7 +91309,6 @@
 0.0.0.0 vacperu.com
 0.0.0.0 vacstresser.su
 0.0.0.0 vacuumadj.com
-0.0.0.0 vadeliyet-tr.live
 0.0.0.0 vadeliyet-tr.net
 0.0.0.0 vadirisikuve.com
 0.0.0.0 vadivel12.github.io
@@ -92624,6 +92623,7 @@
 0.0.0.0 vklcklckkfk.weebly.com
 0.0.0.0 vkloe.com
 0.0.0.0 vkltpojgv.localto.net
+0.0.0.0 vkpostpro.com
 0.0.0.0 vks.kestory.com
 0.0.0.0 vkxcu3gnyq9cwvhv-ke6z9ulgqbnzsmknjwkibei8.vercel.app
 0.0.0.0 vlaaccess.digital
@@ -92979,6 +92979,7 @@
 0.0.0.0 vote-tokensworks-com.pages.dev
 0.0.0.0 vote-tokensworks.net
 0.0.0.0 vote-troll.app
+0.0.0.0 vote-trovemarket.com
 0.0.0.0 vote-tydro.com
 0.0.0.0 vote-umbra.app
 0.0.0.0 vote-umbra.xyz
@@ -96730,7 +96731,6 @@
 0.0.0.0 www.familyledger-llc.com
 0.0.0.0 www.fastradewiz.com
 0.0.0.0 www.fastswapchain.xyz
-0.0.0.0 www.fccra.org.cn
 0.0.0.0 www.fetdefiqw.com
 0.0.0.0 www.fexl.site
 0.0.0.0 www.fgyuju.pics
@@ -97815,7 +97815,6 @@
 0.0.0.0 xesbbv.shop
 0.0.0.0 xetwin.com
 0.0.0.0 xetyuiomnxcewat.vercel.app
-0.0.0.0 xever.bet
 0.0.0.0 xevest.com
 0.0.0.0 xevorte.com
 0.0.0.0 xexchanger.pages.dev
@@ -98156,6 +98155,7 @@
 0.0.0.0 xn--monshots-43a.net
 0.0.0.0 xn--monshots-53a.app
 0.0.0.0 xn--monshots-53a.net
+0.0.0.0 xn--monshots-e4a.app
 0.0.0.0 xn--monshots-e6c.net
 0.0.0.0 xn--monshots-f4a.app
 0.0.0.0 xn--monshots-f4a.com
