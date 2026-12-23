@@ -1,4 +1,4 @@
-# BlockTide 2026-12-23T05:59:36Z - https://github.com/DKadji/blocktide
+# BlockTide 2026-12-23T13:47:01Z - https://github.com/DKadji/blocktide
 /ip firewall address-list remove [find list=blocktide]
 /ip firewall address-list
 add list=blocktide address=1.10.16.0/20
