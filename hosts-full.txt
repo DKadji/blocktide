@@ -1,4 +1,4 @@
-# BlockTide 2026-12-26T21:49:29Z - https://github.com/DKadji/blocktide
+# BlockTide 2026-12-27T05:43:44Z - https://github.com/DKadji/blocktide
 0.0.0.0 browsercdn.com
 0.0.0.0 dockstoregateway.org
 0.0.0.0 setuppdfsoft.com
@@ -495,6 +495,7 @@
 0.0.0.0 1hotnaix1x.blogspot.com
 0.0.0.0 1huj8.say-yt-host.workers.dev
 0.0.0.0 1hyperliquid.pages.dev
+0.0.0.0 1iinch.gr.com
 0.0.0.0 1inch-com-swap.surge.sh
 0.0.0.0 1inch-dapp-router-v61.netlify.app
 0.0.0.0 1inch-dapp-router-v88.netlify.app
@@ -4979,6 +4980,7 @@
 0.0.0.0 am.coinbase.com.lc
 0.0.0.0 am1bot.cfd
 0.0.0.0 am2252.top
+0.0.0.0 am22fcu.web.app
 0.0.0.0 amaaaannnnn.github.io
 0.0.0.0 amaaddictionfree.com
 0.0.0.0 amaarahmed806-rgb.github.io
@@ -5612,7 +5614,6 @@
 0.0.0.0 amlsystemmonitor.net
 0.0.0.0 amltrc.pro
 0.0.0.0 amltrc20.com
-0.0.0.0 amltron.com
 0.0.0.0 amltron.vercel.app
 0.0.0.0 amltrustable.com
 0.0.0.0 amltrustchecker.icu
@@ -6632,7 +6633,6 @@
 0.0.0.0 app-fxrpfi-flare-8eh83djy83n.web.app
 0.0.0.0 app-gamercoin.xyz
 0.0.0.0 app-gestion-servicioweb.com
-0.0.0.0 app-girisyap.icu
 0.0.0.0 app-gitikraken.pages.dev
 0.0.0.0 app-gitkra-ken-eqy.pages.dev
 0.0.0.0 app-gizatech.xyz
@@ -7959,6 +7959,7 @@
 0.0.0.0 arcstableswap.app
 0.0.0.0 arcswap.netlify.app
 0.0.0.0 arctic-quest.com
+0.0.0.0 arcticachillers.com
 0.0.0.0 arcticcc.shop
 0.0.0.0 arcticclimateobservatory.com
 0.0.0.0 arcticdisco.com
@@ -8698,7 +8699,6 @@
 0.0.0.0 atlasbet1882.com
 0.0.0.0 atlasbitvip.com
 0.0.0.0 atlasbound.shop
-0.0.0.0 atlasc.cc
 0.0.0.0 atlascorecapital.com
 0.0.0.0 atlascro-my-sharepoint-online.vercel.app
 0.0.0.0 atlasdao.app
@@ -9482,7 +9482,6 @@
 0.0.0.0 auto-crypto.click
 0.0.0.0 auto-dappsyntax.pages.dev
 0.0.0.0 auto-desktop.apper.so
-0.0.0.0 auto-earnsglobal.ltd
 0.0.0.0 auto-syncnet.pages.dev
 0.0.0.0 auto-unfall-schaden.de
 0.0.0.0 auto.chatgptown.cn
@@ -9695,6 +9694,7 @@
 0.0.0.0 avexbet.com
 0.0.0.0 avexpro60.de
 0.0.0.0 avexprofit.biz
+0.0.0.0 avexprofitai.shop
 0.0.0.0 avg-post-templates-dev.pages.dev
 0.0.0.0 avhe-a9.aazhan70a.top
 0.0.0.0 avhereuri.digital
@@ -10021,7 +10021,6 @@
 0.0.0.0 azulcargo.github.io
 0.0.0.0 azulviagensipora.org
 0.0.0.0 azulviagensjundiai.com.br
-0.0.0.0 azulvibe.shop
 0.0.0.0 azura.haulertrucks.com
 0.0.0.0 azurajewelrystore.shop
 0.0.0.0 azurancia-nl.fyi
@@ -14220,6 +14219,7 @@
 0.0.0.0 bloomspace.shop
 0.0.0.0 bloomtracking.com
 0.0.0.0 bloomtradingbot.com
+0.0.0.0 bloomwholesalefashion.shop
 0.0.0.0 blooziestore.shop
 0.0.0.0 blooziewear.shop
 0.0.0.0 blop.fun
@@ -15242,7 +15242,6 @@
 0.0.0.0 botresolvedapps.com.ng
 0.0.0.0 bots-aml.com
 0.0.0.0 botsandbooks.de
-0.0.0.0 bottegadelgigliostyle.shop
 0.0.0.0 bottesanfibioco.shop
 0.0.0.0 bottesanfibiofashion.shop
 0.0.0.0 bottonrline.com
@@ -15502,6 +15501,7 @@
 0.0.0.0 brett2onbase.entrance-cryptolist.com
 0.0.0.0 brettspielezentrumstore.shop
 0.0.0.0 brevanequotenure.net
+0.0.0.0 brevi.network
 0.0.0.0 brevioneira-up.com
 0.0.0.0 brevis.pages.dev
 0.0.0.0 brevisnetwork.com
@@ -16680,7 +16680,6 @@
 0.0.0.0 buy14thaddiction.shop
 0.0.0.0 buy1620workwear.shop
 0.0.0.0 buy1924.shop
-0.0.0.0 buy1mdnutrition.shop
 0.0.0.0 buy361australia.shop
 0.0.0.0 buyabelfragrance.shop
 0.0.0.0 buyacademymuseumstore.shop
@@ -16692,7 +16691,6 @@
 0.0.0.0 buyaldiq.com
 0.0.0.0 buyalexandrarenke.shop
 0.0.0.0 buyalfaparfmilano.shop
-0.0.0.0 buyalfredoponticelli.shop
 0.0.0.0 buyalicelanehome.shop
 0.0.0.0 buyalioli.shop
 0.0.0.0 buyallparts.shop
@@ -17273,6 +17271,7 @@
 0.0.0.0 c1b93000.bvfhgvuddfh.pages.dev
 0.0.0.0 c1c1-489991573399.southamerica-east1.run.app
 0.0.0.0 c1fq2wu4.motorcycles
+0.0.0.0 c1google.com
 0.0.0.0 c1ientebrada.blob.core.windows.net
 0.0.0.0 c1t77f-kehr8a7q8-arcadawebapps2.vercel.app
 0.0.0.0 c1t77f.vercel.app
@@ -18202,7 +18201,6 @@
 0.0.0.0 caswex.pro
 0.0.0.0 caswin.pro
 0.0.0.0 casx.bet
-0.0.0.0 casx.win
 0.0.0.0 casxov.com
 0.0.0.0 casxw.com
 0.0.0.0 caszox.com
@@ -18289,6 +18287,7 @@
 0.0.0.0 cavorenzio.shop
 0.0.0.0 cavorqueno.org
 0.0.0.0 cavrontelyx-soft.com
+0.0.0.0 cawa4d.org
 0.0.0.0 cawereda.blog
 0.0.0.0 cawnvauitt.lovable.app
 0.0.0.0 cayrix.com
@@ -18529,6 +18528,7 @@
 0.0.0.0 cedu.aue.ae
 0.0.0.0 ceedal.com
 0.0.0.0 ceeld.weebly.com
+0.0.0.0 ceepe.sbs
 0.0.0.0 ceex.com
 0.0.0.0 ceiling.cat
 0.0.0.0 cek-transaksi.firebaseapp.com
@@ -19688,6 +19688,7 @@
 0.0.0.0 claim-c12.netlify.app
 0.0.0.0 claim-ca.netlify.app
 0.0.0.0 claim-cai.pro
+0.0.0.0 claim-cake.finance
 0.0.0.0 claim-cake.xyz
 0.0.0.0 claim-calvin.pages.dev
 0.0.0.0 claim-camphaven.org
@@ -20573,8 +20574,6 @@
 0.0.0.0 click2prize.com
 0.0.0.0 clickandfixx.com
 0.0.0.0 clickbox-samsung.pages.dev
-0.0.0.0 clickbusd.com
-0.0.0.0 clickbusf.com
 0.0.0.0 clickbusk.com
 0.0.0.0 clickcompound.com
 0.0.0.0 clicker-verse-bitcoin-com.pages.dev
@@ -20618,7 +20617,6 @@
 0.0.0.0 clientlogin.eistee-mediart.de
 0.0.0.0 clientonlineapp.com
 0.0.0.0 clients-cdiscount.espaces-client.com
-0.0.0.0 clients.tristero-dex.com
 0.0.0.0 clientservicepro.icu
 0.0.0.0 cliffedekllc.com
 0.0.0.0 cliffsfundmere.com
@@ -20650,7 +20648,6 @@
 0.0.0.0 clixlocker.icu
 0.0.0.0 clixor-en.wixstudio.com
 0.0.0.0 clk-14.healthstips.info
-0.0.0.0 cllicksbus.com
 0.0.0.0 clo-ud-ledgr-eng.pages.dev
 0.0.0.0 clockpoint.com.br
 0.0.0.0 clockwork-appliance-repair.com
@@ -21234,6 +21231,7 @@
 0.0.0.0 coin-chrome-extn.framer.ai
 0.0.0.0 coin-code.xyz
 0.0.0.0 coin-coinbase.created.app
+0.0.0.0 coin-com-ext-begin.pages.dev
 0.0.0.0 coin-com-ext-connect.pages.dev
 0.0.0.0 coin-com-extension.pages.dev
 0.0.0.0 coin-corex.com
@@ -22054,6 +22052,7 @@
 0.0.0.0 coininvestory.com
 0.0.0.0 coininvests.com
 0.0.0.0 coiniq.pages.dev
+0.0.0.0 coinita.blogspot.com
 0.0.0.0 coiniybessiprrologn.godaddysites.com
 0.0.0.0 coinjbaseprozlogiii.godaddysites.com
 0.0.0.0 coinjoin.app
@@ -23790,6 +23789,7 @@
 0.0.0.0 crestlinetrust.com
 0.0.0.0 crestoral.org
 0.0.0.0 crestpaylimited.com
+0.0.0.0 crestpoint-trustsbank.com
 0.0.0.0 crestrendamere.digital
 0.0.0.0 crestrendflow.com
 0.0.0.0 crestrendflow.live
@@ -24862,7 +24862,6 @@
 0.0.0.0 cypher-digital.com
 0.0.0.0 cypher.votings.workers.dev
 0.0.0.0 cypherchicago.com
-0.0.0.0 cyphereth.net
 0.0.0.0 cyphergoat.org
 0.0.0.0 cyphwallet.com
 0.0.0.0 cypruscoin.club
@@ -26081,6 +26080,7 @@
 0.0.0.0 deerpark.spahotel.guru
 0.0.0.0 deex-dyydx-io.pages.dev
 0.0.0.0 deezloader.org
+0.0.0.0 def-uniswap.at
 0.0.0.0 defa.digital
 0.0.0.0 defaazz.com
 0.0.0.0 default-ldgr-page.weebly.com
@@ -28692,7 +28692,6 @@
 0.0.0.0 drenvo.net
 0.0.0.0 drenvoanalyse.digital
 0.0.0.0 dressbayouquit.shop
-0.0.0.0 drevinas.com
 0.0.0.0 drevonlinkgpt.live
 0.0.0.0 drewno-forma.lovable.app
 0.0.0.0 drewplyt.live
@@ -29718,6 +29717,7 @@
 0.0.0.0 edfdc0fa5e2ae6e3c6d7156f3b2ce00c.cdn.bubble.io
 0.0.0.0 edfedfeew.blogspot.com
 0.0.0.0 edge-aerodrome-slipstream-us.pages.dev
+0.0.0.0 edge-amisto.com
 0.0.0.0 edge-bitcoin-and-crypto-wallet.apk.gold
 0.0.0.0 edge-bridge-eng.wixstudio.com
 0.0.0.0 edge-coin-extension-help.pages.dev
@@ -31676,6 +31676,7 @@
 0.0.0.0 erbium.org
 0.0.0.0 erblassen.de
 0.0.0.0 erc-trust-wallet.vercel.app
+0.0.0.0 erc20.vercel.app
 0.0.0.0 erc20scan.com
 0.0.0.0 erc20trades.online
 0.0.0.0 ercdemo.netlify.app
@@ -33792,6 +33793,7 @@
 0.0.0.0 fake-fragment.vercel.app
 0.0.0.0 fake.fvia.io
 0.0.0.0 fakebill.club
+0.0.0.0 fakebill.lephanquocanh.org
 0.0.0.0 fakebill.vps6s.com
 0.0.0.0 fakebillck.io
 0.0.0.0 fakebillre.net
@@ -34380,7 +34382,6 @@
 0.0.0.0 federalemployeeloans.com
 0.0.0.0 federalnewsmagazine.com
 0.0.0.0 federalreservebank.company
-0.0.0.0 federalunioncapitallc.icu
 0.0.0.0 fedex-olive.vercel.app
 0.0.0.0 fedex.apple-cl0ud.com
 0.0.0.0 fedexairline.shop
@@ -37202,7 +37203,6 @@
 0.0.0.0 gbtonline.icu
 0.0.0.0 gbup.app
 0.0.0.0 gbwfwg.com
-0.0.0.0 gbwhata.app
 0.0.0.0 gbwhata.pages.dev
 0.0.0.0 gbwhataa.app
 0.0.0.0 gbwhatsapp-22f.pages.dev
@@ -37797,6 +37797,7 @@
 0.0.0.0 getdiscount.vip
 0.0.0.0 getdownloadstudio.net
 0.0.0.0 getdrop.live
+0.0.0.0 getefootballcoins.com
 0.0.0.0 getegms.github.io
 0.0.0.0 getegratenj.lovable.app
 0.0.0.0 getetherzone.xyz
@@ -39379,6 +39380,7 @@
 0.0.0.0 grokvitrium.net
 0.0.0.0 grokvitrium.org
 0.0.0.0 grokvoxus.com
+0.0.0.0 grokybet.com
 0.0.0.0 gromadzinwestin.shop
 0.0.0.0 groman.pro
 0.0.0.0 grondredgilarvex.shop
@@ -44502,6 +44504,7 @@
 0.0.0.0 io-traezor-suitr.pages.dev
 0.0.0.0 io-traezor.pages.dev
 0.0.0.0 io-traezr-bridge.pages.dev
+0.0.0.0 io-treezo-startt.wixstudio.com
 0.0.0.0 io-trejr-start-en.pages.dev
 0.0.0.0 io-treser-startsio.wixstudio.com
 0.0.0.0 io-trexor-starts.wixstudio.com
@@ -46076,6 +46079,7 @@
 0.0.0.0 jupitur-seap.net
 0.0.0.0 jupiverse.onspace.app
 0.0.0.0 jupjup.org
+0.0.0.0 jupk.pages.dev
 0.0.0.0 jupksdrop.pages.dev
 0.0.0.0 jupland.com
 0.0.0.0 juplandia.xyz
@@ -46826,7 +46830,6 @@
 0.0.0.0 kichitan.nu3a.com
 0.0.0.0 kiciuonlogxn.gitbook.io
 0.0.0.0 kick-it-soccer.com
-0.0.0.0 kickgamb.com
 0.0.0.0 kicklike.com
 0.0.0.0 kickofftv26.com
 0.0.0.0 kicucoimnlogxnio.godaddysites.com
@@ -48247,6 +48250,7 @@
 0.0.0.0 krakenmarket-net-aes.pages.dev
 0.0.0.0 krakenmarket.cv
 0.0.0.0 krakenmarket.to
+0.0.0.0 krakenmarketonion.com
 0.0.0.0 krakenmarketplace.pages.dev
 0.0.0.0 krakenmarketplaces.cc
 0.0.0.0 krakenmirror-to.pages.dev
@@ -49387,7 +49391,6 @@
 0.0.0.0 lanscaner.org
 0.0.0.0 lanscope.network
 0.0.0.0 lantai.co
-0.0.0.0 lanternequiholt.click
 0.0.0.0 lanternrendvale.net
 0.0.0.0 lanternrendvaleai.pro
 0.0.0.0 lantsea.com
@@ -51372,7 +51375,6 @@
 0.0.0.0 ledgerwallet.im
 0.0.0.0 ledgerwallet.vip
 0.0.0.0 ledgerwalletdeviceupdate.com
-0.0.0.0 ledgerwalletdeviceupdateweb3.com
 0.0.0.0 ledgerwalletmanager.web.app
 0.0.0.0 ledgerwalletrelease.com
 0.0.0.0 ledgerwalletrussia.ru
@@ -53027,6 +53029,7 @@
 0.0.0.0 live-openseasmint27.vercel.app
 0.0.0.0 live-openseasmint28.vercel.app
 0.0.0.0 live-openseasmint29.vercel.app
+0.0.0.0 live-openseasmint30.vercel.app
 0.0.0.0 live-paqerstrabe.com
 0.0.0.0 live-platform.wixstudio.com
 0.0.0.0 live-psyopanime.org
@@ -54766,7 +54769,6 @@
 0.0.0.0 m.welookie.com
 0.0.0.0 m.whatsapp.ih.hl.cn
 0.0.0.0 m.whcore.com
-0.0.0.0 m.xbit-dex.com
 0.0.0.0 m.xianlangyun.com
 0.0.0.0 m.xpj33884.com
 0.0.0.0 m.xpj5s.com
@@ -56044,7 +56046,6 @@
 0.0.0.0 medlloyd.org
 0.0.0.0 medpharmacygroup.ge
 0.0.0.0 medusa.services
-0.0.0.0 meduza.one
 0.0.0.0 mee6.pages.dev
 0.0.0.0 meebits.futbol
 0.0.0.0 meeetus.icu
@@ -56079,6 +56080,7 @@
 0.0.0.0 meeting-in.online
 0.0.0.0 meeting-in.xyz
 0.0.0.0 meeting3745.live
+0.0.0.0 meetingjoincenter.world
 0.0.0.0 meetingtv.us
 0.0.0.0 meetliveevents.com
 0.0.0.0 meetmarkpoint.com
@@ -56283,6 +56285,7 @@
 0.0.0.0 mellgamebot.live
 0.0.0.0 mellgamers.cc
 0.0.0.0 mellgames.cc
+0.0.0.0 mellgamex.live
 0.0.0.0 mellgamin.live
 0.0.0.0 mellgamios.cc
 0.0.0.0 mellgams.com
@@ -58975,6 +58978,7 @@
 0.0.0.0 moonbirds-nft-al4.pages.dev
 0.0.0.0 moonbirds-rpcdebug.pages.dev
 0.0.0.0 moonboymeme.fun
+0.0.0.0 moonbull.io
 0.0.0.0 moondexo.com
 0.0.0.0 moondoteth.github.io
 0.0.0.0 moondumpster-pwa.pages.dev
@@ -61049,7 +61053,6 @@
 0.0.0.0 neobulix.org
 0.0.0.0 neobytex.com
 0.0.0.0 neocoin-migration.pages.dev
-0.0.0.0 neodeny.com
 0.0.0.0 neogamma.loader.jp
 0.0.0.0 neogates.com
 0.0.0.0 neoimport.ru
@@ -61821,7 +61824,6 @@
 0.0.0.0 nexorafinance.fun
 0.0.0.0 nexoralauncher.cc
 0.0.0.0 nexoratrustbanks.com
-0.0.0.0 nexore.online
 0.0.0.0 nexorentis.click
 0.0.0.0 nexoriabnk.ltd
 0.0.0.0 nexorion-finance.pro
@@ -62678,7 +62680,6 @@
 0.0.0.0 novafinpulsetrade.com
 0.0.0.0 novaformaplus.com
 0.0.0.0 novaforteltd.com
-0.0.0.0 novafund-app.xyz
 0.0.0.0 novafund-de.com
 0.0.0.0 novafund-it.com
 0.0.0.0 novafund1000-it.fyi
@@ -65683,7 +65684,6 @@
 0.0.0.0 pay-heleket.click
 0.0.0.0 pay-hoiafly.icu
 0.0.0.0 pay-pal-omega.vercel.app
-0.0.0.0 pay-swift.com
 0.0.0.0 pay-usdt.netlify.app
 0.0.0.0 pay-web3.com
 0.0.0.0 pay.aebooking-com-dubai-shopping.webflow.io
@@ -65909,6 +65909,7 @@
 0.0.0.0 peacesolana.lat
 0.0.0.0 peach-bamboo-handle.shop
 0.0.0.0 peachpuff-wallaby-592757.hostingersite.com
+0.0.0.0 peachykidcoin.com
 0.0.0.0 peachykidcoin.live
 0.0.0.0 peak39.by
 0.0.0.0 peakcapitalpro.com
@@ -66159,6 +66160,7 @@
 0.0.0.0 peradesktopwallet.app
 0.0.0.0 perahu4d.com
 0.0.0.0 perainbet.net
+0.0.0.0 peraj.com
 0.0.0.0 perc-git-main-perc-websites-projects.vercel.app
 0.0.0.0 perc.exchange
 0.0.0.0 percex.co.nexvra.pro
@@ -68626,6 +68628,7 @@
 0.0.0.0 privcards.com
 0.0.0.0 prive-casino-france.com
 0.0.0.0 privetkort.com
+0.0.0.0 privetstvennyy-bonus.cfd
 0.0.0.0 privnote.at
 0.0.0.0 privnote.best
 0.0.0.0 privnotes.icu
@@ -70139,6 +70142,7 @@
 0.0.0.0 qfstellarvault.com
 0.0.0.0 qfsvaultx.org
 0.0.0.0 qfsweb3-blockchain.vercel.app
+0.0.0.0 qfsweb3shiledledger.com.octopuscreditunion.com
 0.0.0.0 qfswebbackup.com
 0.0.0.0 qfsworldquantum.com
 0.0.0.0 qfsworldvault.net
@@ -71351,6 +71355,7 @@
 0.0.0.0 rakshitham273-cpu.github.io
 0.0.0.0 rakshya-khadgi.github.io
 0.0.0.0 rakuten-bank-info.netlify.app
+0.0.0.0 rakuten-fr.cs-post-claim-pictures.sgizmo.com
 0.0.0.0 rakuten.ueno-edp.jp
 0.0.0.0 rakutenpromos.com.br
 0.0.0.0 ralcar.live
@@ -71703,7 +71708,6 @@
 0.0.0.0 rblxtools.pages.dev
 0.0.0.0 rbmaisons.com
 0.0.0.0 rbmonn.com
-0.0.0.0 rbmulti.top
 0.0.0.0 rbox10.netlify.app
 0.0.0.0 rbs-cookie.ru
 0.0.0.0 rbtxwlt34.pages.dev
@@ -71799,7 +71803,6 @@
 0.0.0.0 rcclub.biz
 0.0.0.0 rcclub.cc
 0.0.0.0 rcelo-software.github.io
-0.0.0.0 rcmainsvault-pages.com
 0.0.0.0 rcode.click
 0.0.0.0 rcofinance.com
 0.0.0.0 rconinatpon.lovable.app
@@ -75660,7 +75663,6 @@
 0.0.0.0 securechase.customersdocs.org
 0.0.0.0 securecompose.com
 0.0.0.0 secureconnectchain.com
-0.0.0.0 secureconnectips.xyz
 0.0.0.0 secured-dapps.vercel.app
 0.0.0.0 secured-online.github.io
 0.0.0.0 secured-pdf.s3.ca-central-1.amazonaws.com
@@ -76781,6 +76783,7 @@
 0.0.0.0 shopeeid678.blogspot.com
 0.0.0.0 shopeeid727.blogspot.com
 0.0.0.0 shopeeid78.blogspot.com
+0.0.0.0 shopeeinc1111.blogspot.com
 0.0.0.0 shopeeind-2023.blogspot.com
 0.0.0.0 shopeeindonesia-2021.blogspot.com
 0.0.0.0 shopeeindonesia24.blogspot.com
@@ -78460,7 +78463,6 @@
 0.0.0.0 sol.band
 0.0.0.0 sol.com
 0.0.0.0 sol1.ca
-0.0.0.0 sol1cit4-aqu1.webcindario.com
 0.0.0.0 sol212.pages.dev
 0.0.0.0 sola-xy.pages.dev
 0.0.0.0 solagents.pages.dev
@@ -84541,7 +84543,6 @@
 0.0.0.0 telnavi-gld-zarqumi-a2x9dw67.pages.dev
 0.0.0.0 telnvhy.sbs
 0.0.0.0 telobdvx.sbs
-0.0.0.0 telogenltd.com
 0.0.0.0 telohhtv.sbs
 0.0.0.0 teloracoin.com
 0.0.0.0 telos-4ji.pages.dev
@@ -86036,6 +86037,7 @@
 0.0.0.0 torbakairtya.com
 0.0.0.0 tordark.com
 0.0.0.0 tordarkmarketurl.com
+0.0.0.0 tordex.so
 0.0.0.0 tordex.to
 0.0.0.0 tordipiti.com
 0.0.0.0 tordjman.me
@@ -87007,7 +87009,6 @@
 0.0.0.0 trezor-access.vercel.app
 0.0.0.0 trezor-app-bridge.typedream.app
 0.0.0.0 trezor-ardwarewallet.pages.dev
-0.0.0.0 trezor-backup.io
 0.0.0.0 trezor-bride-conn.pages.dev
 0.0.0.0 trezor-bridge-and.square.site
 0.0.0.0 trezor-bridge-cdn.vercel.app
@@ -87542,7 +87543,6 @@
 0.0.0.0 trise-srv2.pages.dev
 0.0.0.0 trisigmarpc.live
 0.0.0.0 tristepizl.firebaseapp.com
-0.0.0.0 tristero-dex.com
 0.0.0.0 tritondex.ltd
 0.0.0.0 tritrip24.biz
 0.0.0.0 triumphant-kimchi-070481.framer.app
@@ -88094,7 +88094,6 @@
 0.0.0.0 trustaml.app
 0.0.0.0 trustapprove.vercel.app
 0.0.0.0 trustaris-gpt.com
-0.0.0.0 trustassetsexpress.com
 0.0.0.0 trustbancorpfin.com
 0.0.0.0 trustbank-capital.com
 0.0.0.0 trustbank-sbs.pages.dev
@@ -88107,6 +88106,7 @@
 0.0.0.0 trustcard-tw.digital
 0.0.0.0 trustcard.fi
 0.0.0.0 trustcardget.click
+0.0.0.0 trustcardorder.com
 0.0.0.0 trustcardpay.info
 0.0.0.0 trustcardproducts.com
 0.0.0.0 trustcardvip.com
@@ -88205,7 +88205,6 @@
 0.0.0.0 trustslend.com
 0.0.0.0 trustsmartcard.com
 0.0.0.0 trustsnationaldepository.com
-0.0.0.0 trustsphereglobal.com
 0.0.0.0 trustspins.com
 0.0.0.0 truststardelivery.top
 0.0.0.0 trustsvvallet-free.tokens-network-app.eu.org
@@ -90469,6 +90468,7 @@
 0.0.0.0 usa-ledggerlive.weebly.com
 0.0.0.0 usa-ledggr-live.webflow.io
 0.0.0.0 usa-ledgor-starts.pages.dev
+0.0.0.0 usa-ledzo-livlogoz.pages.dev
 0.0.0.0 usa-lejer-help.pages.dev
 0.0.0.0 usa-live-ldgr.pages.dev
 0.0.0.0 usa-live-ledgr-io.pages.dev
@@ -92730,7 +92730,6 @@
 0.0.0.0 volta.bet
 0.0.0.0 voltageglobaltrading.com
 0.0.0.0 voltaic-horizon.com
-0.0.0.0 voltanzaredillo-tech.com
 0.0.0.0 voltaris-shore.com
 0.0.0.0 voltarise-peak.com
 0.0.0.0 voltarium-field.com
@@ -95181,6 +95180,7 @@
 0.0.0.0 westfordcb.com
 0.0.0.0 westgate-dexlink.shop
 0.0.0.0 westinedu.github.io
+0.0.0.0 westlakefishhouse.pages.dev
 0.0.0.0 westlinefinancials.ltd
 0.0.0.0 westmills.com.ua
 0.0.0.0 westonfinlore.shop
@@ -95322,7 +95322,6 @@
 0.0.0.0 whatsapp-web-clone-omega.vercel.app
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp.glutoes.com
-0.0.0.0 whatsapp.gq.hl.cn
 0.0.0.0 whatsapp.ih.hl.cn
 0.0.0.0 whatsapp.net.im
 0.0.0.0 whatsapp.nr.hl.cn
@@ -96321,6 +96320,7 @@
 0.0.0.0 www-instagram-com-seven.vercel.app
 0.0.0.0 www-itausegurancas.rf.gd
 0.0.0.0 www-jojobet-mobil.icu
+0.0.0.0 www-karken-web.daftpage.com
 0.0.0.0 www-kra10.cc
 0.0.0.0 www-kra21.cc
 0.0.0.0 www-kra33-at.com
@@ -97561,6 +97561,7 @@
 0.0.0.0 xa60r-cointelegraph.com
 0.0.0.0 xa60r-fxempire.com
 0.0.0.0 xa60r.com
+0.0.0.0 xa61p.com
 0.0.0.0 xa67p.com
 0.0.0.0 xa70b.com
 0.0.0.0 xa70b.info
@@ -98789,7 +98790,6 @@
 0.0.0.0 yenowin.com
 0.0.0.0 yeovilfield.eu
 0.0.0.0 yep.pt
-0.0.0.0 yepbit2.com
 0.0.0.0 yepbit6.com
 0.0.0.0 yeranvaults.pro
 0.0.0.0 yermokov.su

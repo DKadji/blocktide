@@ -1249,6 +1249,7 @@ alpition.de
 alpitioncapital.de
 alptronpro.digital
 alquervino.digital
+alra.cash
 alrajhigpt.digital
 alta-brasiil.com
 altafinances.org
@@ -1440,7 +1441,6 @@ amlsecure.lol
 amlsecurity.eu
 amlspace.com
 amlstatement.info
-amltron.com
 amltrx-scan.vercel.app
 amlwallets.org
 amlwalletscan.mov
@@ -1713,7 +1713,6 @@ app-dappradar.icu
 app-electrum.com
 app-ethgasfoundation.org
 app-exxods-io.pages.dev
-app-girisyap.icu
 app-gitkra-ken-eqy.pages.dev
 app-hylo.com
 app-hyperliquid-ca99.jvjkogjv.workers.dev
@@ -2099,6 +2098,7 @@ artesanosburgernicoya.link
 artificialdoge.xyz
 artilheiroar15-hub.github.io
 artistguitarsdirect.shop
+artisticafineartstore.shop
 artistictilecollection.shop
 artivault.shop
 artmagic.vercel.app
@@ -2141,6 +2141,7 @@ ashleystewartchic.com
 ashleystewartfashion.shop
 ashot-coinbase.com
 ashumaver54-create.github.io
+ashuniv4.xyz
 ashvogue.shop
 ashworthhq.shop
 ashy-moss-0bc074f03.5.azurestaticapps.net
@@ -2226,7 +2227,6 @@ atlas3io-prime-kongz.web.app
 atlasaeris.com
 atlasbitvip.com
 atlasbound.shop
-atlasc.cc
 atlasunioncredit.com
 atlaxchazebanking.com
 atlusfun.shop
@@ -2413,7 +2413,6 @@ auths-legrwailt.pages.dev
 auths-liveledgr-apps.pages.dev
 auths-trzer-faqs.framer.ai
 authwall-trump.top
-auto-earnsglobal.ltd
 auto-syncnet.pages.dev
 auto-unfall-schaden.de
 autoaiapppl.com
@@ -2553,7 +2552,6 @@ azerty-46.github.io
 azstec.shop
 aztec.sushi-meme.top
 aztecdrago.icu
-azulvibe.shop
 azura.haulertrucks.com
 azure-canyon-7818.vercel.app
 azuredocs-ext-coinbasehelp.webflow.io
@@ -3804,7 +3802,6 @@ botelcopay.net
 botkesaksham.github.io
 botpolymarket.com
 botresolvedapps.com.ng
-bottegadelgigliostyle.shop
 botzarisparisstyle.shop
 boudiomarket.shop
 boudlesszkc.xyz
@@ -4150,9 +4147,7 @@ buttscoin.money
 buxgame.netlify.app
 buy-airdrop.pages.dev
 buy.vgtoken.com
-buy1mdnutrition.shop
 buyalfaparfmilano.shop
-buyalfredoponticelli.shop
 buyalicelanehome.shop
 buyalmondsbury.shop
 buyamphora.shop
@@ -4526,7 +4521,6 @@ castrocvv.org
 casvax.com
 casvek.com
 caswex.pro
-casx.win
 cata-bsc.entrance-cryptolist.com
 catamoto-cats.pages.dev
 catcasinos31w.run
@@ -4602,6 +4596,7 @@ cdn.videeys.site
 cdnchat-whatsapp.com
 cdnmyssoheldapp.wixstudio.com
 cdnwarehouse.network
+cdtoyv.com
 cearsi.io
 cebjiankb2.web.app
 cebjiankb4.web.app
@@ -4828,6 +4823,7 @@ chupapimunyenyoo.github.io
 chwngee.com
 chzelada.pages.dev
 chzngee.com
+cialisbit.com
 ciaotool.io
 cibc-website.github.io
 cicalseminovosrp.com.br
@@ -5015,6 +5011,7 @@ claimnft-airdrop.pages.dev
 claimpinlink.live
 claimqubetics.pages.dev
 claimqubeticslive.pages.dev
+claimr.fun
 claimrexas.pages.dev
 claimrobux-here.blogspot.com
 claims-avici.money
@@ -5082,8 +5079,6 @@ click-mybnbme.staticdomains.app
 click-to-transsfer.vercel.app
 click.swiftpage.marketing
 clickandfixx.com
-clickbusd.com
-clickbusf.com
 clickcompound.com
 clickmints-here9.vercel.app
 clickonibusr.com
@@ -5094,7 +5089,6 @@ clienspartners.com
 client-desktop.wixstudio.com
 clienteapp-acceso.com
 clientonlineapp.com
-clients.tristero-dex.com
 cliffedekllc.com
 climbingup-monad.vercel.app
 clinica.tigercom.com.br
@@ -5104,7 +5098,6 @@ cliponet.net.pe
 clippervestune.com
 clisplusinicio.vercel.app
 clixor-en.wixstudio.com
-cllicksbus.com
 clockpoint.com.br
 clone-011.netlify.app
 clone-facebook-five.vercel.app
@@ -5424,6 +5417,7 @@ coincommunities.io
 coincommunities.pages.dev
 coincommunity-gz.netlify.app
 coincommunity-vu.netlify.app
+coincommunityvoting-gh.netlify.app
 coindecb.com
 coindeskweb3rectification.netlify.app
 coindex-income.com
@@ -5466,6 +5460,7 @@ coinmintone.life
 coinmixer.me
 coinmoc.com
 coinnbaseee.com
+coinnbes-extion-cdn.framer.media
 coinnbess-cdn-web.pages.dev
 coinnextnsion-eng.pages.dev
 coinomize.is
@@ -6175,7 +6170,6 @@ cybrshoke.com
 cygnefructif.net
 cynextavlo.pages.dev
 cypherchicago.com
-cyphereth.net
 cyphergoat.org
 cypto-upholdld.pages.dev
 cyracominternatinal.live
@@ -7082,7 +7076,6 @@ dreamzonekochi.com
 drefxvip.com
 drenrixford.com
 drenvoanalyse.digital
-drevinas.com
 drexironflowai.digital
 drgn48.casino
 drift-protocol-com.pages.dev
@@ -7353,6 +7346,7 @@ edufarm.com.np
 eduuolvera.net
 edward-russell-2026.weebly.com
 edytxcnm.cyou
+ee-payment-issue.web.app
 ee-portal-info.firebaseapp.com
 ee-portal-info.web.app
 ee3zkwf10wmokqmsuiwwlqq7.pages.dev
@@ -7443,6 +7437,7 @@ elevenslauncher.com
 elexbetgirisadresi.com
 elgruporoyc.com
 elidoroappfrance.com
+eligble-layer3foundation.pages.dev
 elige.es
 eligibility-aerodrome.info
 eligibility-concrete.info
@@ -7733,6 +7728,7 @@ eng-tresuite-trezo.wixstudio.com
 eng-trezoiostart-us.wasmer.app
 eng-trezoiostart.vercel.app
 eng-trezroio.readme.io
+eng-trrzor.wixstudio.com
 eng-uphld-logii.pages.dev
 eng-uphlds-us.pages.dev
 eng-us-exeds.pages.dev
@@ -7794,6 +7790,7 @@ epargnez.net
 epargnheim.com
 epargniture.digital
 epargniture.live
+ephantom-wallet.pages.dev
 ephraimabiojiega.wixstudio.com
 epiclotemax2u.pro
 epiclotemaxhex.org
@@ -7968,6 +7965,7 @@ eug-suit-en.pages.dev
 euhkskjvietkoreeark-kgudopnfnldcoqskgbjsfccb.pages.dev
 eul.finance
 euler-swap.com
+euphonious-dodol-fff95a.netlify.app
 eur-rainbet.com
 eur.duvio.shop
 euradoner.com
@@ -8154,6 +8152,7 @@ exoduweb.zapier.app
 exodwaletd.wixstudio.com
 exooduseb3wallet.gitbook.io
 exoosdeusweb.pages.dev
+exorax.net
 exosdeeus-web.pages.dev
 exosdeusweb-io.pages.dev
 exosdus-web3-io.pages.dev
@@ -8392,6 +8391,7 @@ faq-sunswaap-en-us.pages.dev
 faq-swap-defillama-io-us.pages.dev
 faq-trezor-login-help.typedream.app
 faq-trezor-loginn.typedream.app
+faq-trezorsuite-x-us.pages.dev
 faq-trezr-start.pages.dev
 faq-trezur-en-us--en.typedream.app
 faq-trust-wallet-app.pages.dev
@@ -8480,10 +8480,10 @@ feaceit.com
 feamex.com
 feapax.com
 fearless-calendar-501570.framer.app
+feature-upholld-coms.daftpage.com
 febensfect.lovable.app
 feceit.com
 fectosnapin.lovable.app
-federalunioncapitallc.icu
 fedexcompany.cfd
 fedexvia.click
 fedexwqd.com
@@ -9261,7 +9261,6 @@ gbkx6.com
 gbosinconlinefin.com
 gboyspecials.com
 gbwfwg.com
-gbwhata.app
 gbwhata.pages.dev
 gbwhataa.app
 gcomtechsystem.in
@@ -10198,6 +10197,7 @@ hemivex.com
 hendersonsinmissions.blogspot.com
 hengyitong.com.cn
 hent.pro
+heritagefbk.com
 heritagetimileyin85-cloud.github.io
 herocrm.com.br
 heroiplataformavibratoriacaseiropromocao.lovable.app
@@ -10508,6 +10508,7 @@ hwcrms.com
 hwsvault.co.com
 hx173.live
 hx6gydjh.yachts
+hxdi-o4g3u-j6c5m-uf4th4-1n3.pages.dev
 hydranet-finance-i89.vercel.app
 hydration-2--preactjs.netlify.app
 hydrogen-raindrop.netlify.app
@@ -10988,6 +10989,7 @@ inventive-yucca-958870.framer.app
 invest-bf3.pages.dev
 invest-program-kz24.info
 invest.crowncreditunions.com
+investgtx.com
 investhub30.live
 investhubpro.click
 investicijskaplatformahep.org
@@ -11647,7 +11649,6 @@ kiaarr.com
 kianalexjones.com
 kiberswap.com
 kick-it-soccer.com
-kickgamb.com
 kicklike.com
 kids-caring-gifts-giveaways.vercel.app
 kidsmotorbikes.com
@@ -11838,6 +11839,7 @@ kra4.com
 kra4.vip
 kra40-at.cc
 kra40-at.com
+kra40at.com
 kra42.net
 kra43cc.com
 kra45-at.com
@@ -12290,7 +12292,6 @@ landrocker.pages.dev
 lanenefifuvilezavutopu.online
 lanfranconipeduzzi.it
 lanscope.network
-lanternequiholt.click
 lanternrendvale.net
 lapaca.webdirecto.com
 lapetiteaubergedesaintsernin.hostel.town
@@ -12788,7 +12789,6 @@ ledgerstartcom.pages.dev
 ledgerstert.pages.dev
 ledgerswiss.com
 ledgerwallet.vip
-ledgerwalletdeviceupdateweb3.com
 ledgeslive.net
 ledgestarted.framer.media
 ledgestartedapps.wixstudio.com
@@ -13602,7 +13602,6 @@ m.ptfdi.net
 m.securepay.club
 m.tlcasino-trgiris.com
 m.whcore.com
-m.xbit-dex.com
 m.xpj33884.com
 m.y-binance.com.cn
 m.ymca-xm.org
@@ -13704,6 +13703,7 @@ mail.workspace.legionweb.co
 mail1-accedi-libero-staff-it-italy-sslitaly423429kf923kc092kc.casajasmine.ro
 mail2update-c386.firebaseapp.com
 mailaccountupdatesunit.weebly.com
+mailattonline-00817450.weeblysite.com
 mailauth-whatsapp.com
 mailbox00.pythonanywhere.com
 mailboxupdatepage.weebly.com
@@ -13905,7 +13905,6 @@ medicalbitkisel.net
 medipms.com
 mediumspringgreen-turkey-883576.hostingersite.com
 medlloyd.org
-meduza.one
 meeetus.icu
 meek-gingersnap-f2bc31.netlify.app
 meet-schedule.online
@@ -14360,6 +14359,7 @@ microsoftbattle.net
 microsoftcertprep.pages.dev
 microsoftlauncher.app
 microsoftoffice.help
+microsoftoniine.my
 microsoftonline-auth.us
 microsoftsnecessary.duckdns.org
 microsoftspainoffice.weebly.com
@@ -14634,6 +14634,7 @@ moneyswift.munya.co.zw
 monidaqwe.lovable.app
 monitor-trustwallet.com
 monitoring-ural.ru
+monnari-pl.com
 monochams.live
 monogr.ph
 monopoly.es.coimobile.io
@@ -15163,7 +15164,6 @@ neo-cas.cc
 neobali.online
 neobet.cc
 neobitfundix.click
-neodeny.com
 neomurd1506.github.io
 neon59903-alt.github.io
 neonvault.co
@@ -15375,7 +15375,6 @@ nexo-update.live
 nexora-asset.org
 nexora-calvarix.com
 nexora-google.net
-nexore.online
 nexorentis.click
 nexorivagpt.org
 nexorkai-app.digital
@@ -15389,6 +15388,7 @@ nextlayer-datagridpulse.firebaseapp.com
 nextlayer-datagridpulse.web.app
 nextleap.vip
 nextnews-journal.com
+nextradextra.com
 nextrize.org
 nextup.wiki
 nexura-ai-solution.com
@@ -15409,6 +15409,7 @@ nexusfix.xyz
 nexusformnetwork.com
 nexushost.io
 nexuslinkdarknet.com
+nexusmarket.sbs
 nexusmaster205live-boop.github.io
 nexusminelimited.com
 nexusmusic-br.netlify.app
@@ -15558,6 +15559,7 @@ nooma.org.uk
 nooreyasmine.github.io
 noormm-official.github.io
 nootropicsiq.com
+noqianbaoappguanwangrukougw.com.cn
 noqianbaoappguanwangxiazaigw.com.cn
 nora-coinebse.pages.dev
 noraemlak.com
@@ -15608,7 +15610,6 @@ novafi.pro
 novafinancecore.com
 novafinans.digital
 novaformaplus.com
-novafund-app.xyz
 novaire-luxent.shop
 novalendloans.com
 novaraaismartenergyecosystem.digital
@@ -16332,7 +16333,6 @@ pay-for-usdt-trc20-000073.pages.dev
 pay-for-usdt-trc20-000259.pages.dev
 pay-for-usdt-trc20-000304.pages.dev
 pay-heleket.cc
-pay-swift.com
 pay.aebooking-com-dubai-shopping.webflow.io
 pay.bi
 paybiis-com-login.webflow.io
@@ -16903,6 +16903,7 @@ portal-bhd-access.lovable.app
 portal-campnetwork.web.app
 portal-client.co.uk
 portal-coin-bases.framer.media
+portal-coinbas-web.webflow.io
 portal-coinbase-cdn.typedream.app
 portal-coinbase-pro.pages.dev
 portal-conbase-extention-en.pages.dev
@@ -17895,7 +17896,6 @@ rblxbio.com
 rblxdonte.blogspot.com
 rblxlimited.blogspot.com
 rbmaisons.com
-rbmulti.top
 rbup.cc
 rbux4aall.netlify.app
 rbux644.blogspot.com
@@ -17919,7 +17919,6 @@ rbxtips2026-lv12.blogspot.com
 rbxtool.to
 rbxtools.st
 rcatchcoins.blogspot.com
-rcmainsvault-pages.com
 rcode.click
 rcofinance.com
 rcvr.fun
@@ -18121,6 +18120,7 @@ resplendent-boba-fd96e3.netlify.app
 resplendent-souffle-d9c72f.netlify.app
 responsible-menu-490366.framer.app
 responsible-orchid-552259.framer.app
+restabalong.kalsel.polri.go.id
 resto-manage.com
 restore-hyper.com
 restoredportal.pages.dev
@@ -18931,7 +18931,6 @@ securebridge-sync.vercel.app
 securebytestudio.online
 securechainmarkets.com
 securechainmarkets.online
-secureconnectips.xyz
 secured-portal.pages.dev
 securedcapitalbank.com
 securedcoinwallet.pages.dev
@@ -19395,6 +19394,7 @@ skinhousegg.ru
 skiniy.com
 skinkraken.com
 skinnbro.com
+skinnhouse.com
 skinroad.net
 skinsmonkey.co.com
 skinsmonkey.combine.tundragon.com
@@ -19667,7 +19667,6 @@ sol-incinerator.org
 sol-monitor.dycrypto.top
 sol-multiplier.com
 sol-vision.click
-sol1cit4-aqu1.webcindario.com
 sola-xy.pages.dev
 solairdrop-daily.netlify.app
 solairdrops-2d.netlify.app
@@ -19874,6 +19873,7 @@ sp21ct-ravok-biz-zeni-kapu.pages.dev
 sp22ct-nelok-biz-kavi-zaru-e8p.pages.dev
 sp22ct-ravik-biz-zeku-palo.pages.dev
 sp22ct-vemak-biz-kelu-pani.pages.dev
+sp22ct-zarur-biz-loru-kemu.pages.dev
 sp23ct-lorik-biz-vemel-pazun.pages.dev
 sp25ct-tavuri-biz-zemalo-koren.pages.dev
 sp25ct7-orvax-biz-porsen-famlek.pages.dev
@@ -20562,6 +20562,7 @@ suarcorps-outlook-dashboard.pages.dev
 sub-aml.com
 submaindapp.pages.dev
 submitted-x.com
+subnet-ledger.pages.dev
 subnet.gpunet.xyz
 subscription-spotify.com
 subscription.companymessagecenter.com
@@ -20643,6 +20644,7 @@ suits-home.wixstudio.com
 suits-secur.pages.dev
 suitssapp-trezro.wixstudio.com
 suittapps.wixstudio.com
+suitte-apps.wixstudio.com
 suittetrzor-io-web.square.site
 suivexa.com
 suivi-acheminements.info
@@ -21135,7 +21137,6 @@ tellidex.io
 tellsstraawellxc.weebly.com
 telmora-nqx-zentora-c4x3dp95.pages.dev
 telobdvx.sbs
-telogenltd.com
 telohhtv.sbs
 teloracoin.com
 telos.run
@@ -21342,6 +21343,7 @@ thetrader-ai.com
 theturtlefranklin.digital
 theukmap.com
 theultimafinancs.vercel.app
+thewakechurch.org
 thewestgrove.shop
 theworkbridge.work
 theworkbridge.work.remoterolehub.com
@@ -21465,6 +21467,7 @@ togetherweshine.co
 toickfwt.sbs
 tokactiv.com
 tokawallet.com
+token-bisloot.com
 token-creator.fun
 token-drop.netlify.app
 token-lumia.web.app
@@ -21777,7 +21780,6 @@ trezoor-support-bridge.pages.dev
 trezoorr--thego.gitbook.io
 trezor--brioge--help.gitbook.io
 trezor-ardwarewallet.pages.dev
-trezor-backup.io
 trezor-bridge-cloud-cdn.wasmer.app
 trezor-bridge-docs-help.typedream.app
 trezor-bridge-help-public-sso.typedream.app
@@ -21895,7 +21897,6 @@ tripscan19.com
 tripscan33.com
 trisigmarpc.live
 tristepizl.firebaseapp.com
-tristero-dex.com
 tritondex.ltd
 trizor-bridg.pages.dev
 trizor-s.pages.dev
@@ -22024,7 +22025,6 @@ trust-wllt.pages.dev
 trust.web-wallet.at
 trust1.tweb3-coinex18.fun
 trustagestablecoinwallet.com
-trustassetsexpress.com
 trustbank-capital.com
 trustcard-trustwallet.com
 trustcard-tw.digital
@@ -22047,7 +22047,6 @@ trustplus.co.com
 trustprod.com
 trustscreditcard.com
 trustshieldrefunds.com
-trustsphereglobal.com
 truststardelivery.top
 trustswallett.net
 trustt-tools-en.pages.dev
@@ -22245,6 +22244,7 @@ twittergif.com
 twitterpowersearch.com
 twiz-infhjjhj.onrender.com
 twlist.com
+twogamb.at
 twoilprn.sbs
 twostrangers.forum
 twq.vercel.app
@@ -22323,6 +22323,7 @@ uk-exodus.com
 uk-o2-recharge.com
 uk-rainbet.org
 uk38webdesk.us
+uk42webdesk.us
 uksportylive.blogspot.com
 ultimatcshop.cc
 ultimate-app-liveledge.pages.dev
@@ -23170,7 +23171,6 @@ volt-bridge.com
 volt-mirror.com
 volt-mosaic.com
 voltaic-horizon.com
-voltanzaredillo-tech.com
 voltaris-shore.com
 voltarise-peak.com
 voltarium-field.com
@@ -23805,7 +23805,6 @@ whatsapp-clone-4htl.onrender.com
 whatsapp-clone-delta-two.vercel.app
 whatsapp-dp-images.in
 whatsapp-security-absurd.pages.dev
-whatsapp.gq.hl.cn
 whatsappai.co.il
 whatsappbrnoticias.blogspot.com
 whatsapper.leadball.ru
@@ -23930,6 +23929,7 @@ wlfiproof.com
 wlfislippage.com
 wlfisolana.com
 wlfivapo.com
+wlfiwallstreet.com
 wlfiweb3.com
 wlh.ywe.mybluehost.me
 wlosmd33.blogspot.com
@@ -24541,6 +24541,7 @@ xonuruzirule.com
 xordefi.com
 xorfy.com
 xorqevin.app
+xorqevin.club
 xorqevin.online
 xorqevin.work
 xoven-aisoft.com
@@ -24649,7 +24650,6 @@ yellow-disk-6212.06a8a063.workers.dev
 yellow.cards
 yenowin.com
 yeovilfield.eu
-yepbit2.com
 yesmft-whitelisting.pages.dev
 yesnoerror.xyz
 yestrx.pages.dev
