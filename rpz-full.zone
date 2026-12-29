@@ -1,6 +1,6 @@
-; BlockTide 2026-12-28T22:26:49Z - https://github.com/DKadji/blocktide
+; BlockTide 2026-12-29T07:04:49Z - https://github.com/DKadji/blocktide
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2026122822 3600 600 604800 300
+@ IN SOA localhost. hostmaster.localhost. 2026122907 3600 600 604800 300
 @ IN NS localhost.
 browsercdn.com CNAME .
 *.browsercdn.com CNAME .
@@ -2572,6 +2572,8 @@ websoftwarestore.com CNAME .
 *.5jjen4v70c-d10b33caf0.vercel.app CNAME .
 5jkgnpeabvm0alad7cs.vercel.app CNAME .
 *.5jkgnpeabvm0alad7cs.vercel.app CNAME .
+5jkl8ae8ph.ucarecd.net CNAME .
+*.5jkl8ae8ph.ucarecd.net CNAME .
 5jqlw2n7aft2yo5ipop5xc42rwit37htseodftn2jbpoczkb5scq.arweave.net CNAME .
 *.5jqlw2n7aft2yo5ipop5xc42rwit37htseodftn2jbpoczkb5scq.arweave.net CNAME .
 5kaak6p.life CNAME .
@@ -23800,8 +23802,6 @@ betmatchcasinoofficial.com CNAME .
 *.betmatchcasinoofficial.com CNAME .
 betmatchcasinos.de CNAME .
 *.betmatchcasinos.de CNAME .
-betmatchgame.de CNAME .
-*.betmatchgame.de CNAME .
 betmatchhu.com CNAME .
 *.betmatchhu.com CNAME .
 betmatchkkaszino.com CNAME .
@@ -62380,6 +62380,8 @@ espresso-registration.app CNAME .
 *.espresso-registration.app CNAME .
 espresso-site.pages.dev CNAME .
 *.espresso-site.pages.dev CNAME .
+espresso-v0-1.webflow.io CNAME .
+*.espresso-v0-1.webflow.io CNAME .
 espresso-web-app.pages.dev CNAME .
 *.espresso-web-app.pages.dev CNAME .
 espresso.builders CNAME .
@@ -90392,6 +90394,8 @@ jokerapp678f.net CNAME .
 *.jokerapp678f.net CNAME .
 jokergames.live CNAME .
 *.jokergames.live CNAME .
+jokermix.io CNAME .
+*.jokermix.io CNAME .
 jokersec0120.github.io CNAME .
 *.jokersec0120.github.io CNAME .
 jokerstar-it.com CNAME .
@@ -90614,8 +90618,6 @@ jrqwoukapy.1st-assylum.org CNAME .
 *.jrqwoukapy.1st-assylum.org CNAME .
 jrsdesignart.com CNAME .
 *.jrsdesignart.com CNAME .
-js-binance.cn CNAME .
-*.js-binance.cn CNAME .
 js-cdn.live CNAME .
 *.js-cdn.live CNAME .
 js050.com CNAME .
@@ -97158,6 +97160,8 @@ kyc.digitalmps.app CNAME .
 *.kyc.digitalmps.app CNAME .
 kycnot.io CNAME .
 *.kycnot.io CNAME .
+kycnotlist.io CNAME .
+*.kycnotlist.io CNAME .
 kyconnlogon.webflow.io CNAME .
 *.kyconnlogon.webflow.io CNAME .
 kycpinet.com CNAME .
@@ -114932,8 +114936,6 @@ microsoftalerts365.com CNAME .
 *.microsoftalerts365.com CNAME .
 microsoftauthenticatorappdownload.com CNAME .
 *.microsoftauthenticatorappdownload.com CNAME .
-microsoftbattle.net CNAME .
-*.microsoftbattle.net CNAME .
 microsoftcertprep.pages.dev CNAME .
 *.microsoftcertprep.pages.dev CNAME .
 microsoftcom.live CNAME .
@@ -122620,8 +122622,6 @@ newbreedlifearts.org CNAME .
 *.newbreedlifearts.org CNAME .
 newbridge-us.wixstudio.com CNAME .
 *.newbridge-us.wixstudio.com CNAME .
-newcfvl.pages.dev CNAME .
-*.newcfvl.pages.dev CNAME .
 newcheckeligibilitypage-ux.netlify.app CNAME .
 *.newcheckeligibilitypage-ux.netlify.app CNAME .
 newclearunionbank.com CNAME .
@@ -126758,6 +126758,8 @@ omnicom-hiring.com CNAME .
 *.omnicom-hiring.com CNAME .
 omnicomproductionstudios.github.io CNAME .
 *.omnicomproductionstudios.github.io CNAME .
+omniseemix.com CNAME .
+*.omniseemix.com CNAME .
 omniseemix.io CNAME .
 *.omniseemix.io CNAME .
 omnivariational.io CNAME .
@@ -149954,8 +149956,6 @@ sdl.link CNAME .
 *.sdl.link CNAME .
 sdlclothing.org CNAME .
 *.sdlclothing.org CNAME .
-sdlon1.cc CNAME .
-*.sdlon1.cc CNAME .
 sdm-admin.orca.partners CNAME .
 *.sdm-admin.orca.partners CNAME .
 sdmsapp.com CNAME .
@@ -171918,6 +171918,8 @@ torzon-market.com CNAME .
 *.torzon-market.com CNAME .
 torzon-market.net CNAME .
 *.torzon-market.net CNAME .
+torzon-market2026.com CNAME .
+*.torzon-market2026.com CNAME .
 torzon-mirror.com CNAME .
 *.torzon-mirror.com CNAME .
 torzon-mirrors.cfd CNAME .
@@ -183564,8 +183566,6 @@ venkateshreddy606.github.io CNAME .
 *.venkateshreddy606.github.io CNAME .
 venkatin.pro CNAME .
 *.venkatin.pro CNAME .
-veno-finance.org CNAME .
-*.veno-finance.org CNAME .
 venobets.com CNAME .
 *.venobets.com CNAME .
 venom-1hg.pages.dev CNAME .
