@@ -1,4 +1,4 @@
-! BlockTide 2026-12-31T19:49:47Z - https://github.com/DKadji/blocktide
+! BlockTide 2027-01-01T06:52:28Z - https://github.com/DKadji/blocktide
 ||browsercdn.com^
 ||dockstoregateway.org^
 ||setuppdfsoft.com^
@@ -5475,7 +5475,6 @@
 ||amlscan.fund^
 ||amlscan.one^
 ||amlscan.org^
-||amlscan.uk^
 ||amlscan.zip^
 ||amlscanner.cc^
 ||amlscannsecurity.digital^
@@ -5606,7 +5605,6 @@
 ||amyadamsfan.com^
 ||amycanterbury.com^
 ||amyhowargo.shop^
-||amyid.com^
 ||amykathrynduncan.com^
 ||amylzz2823.com^
 ||amyvanderoef.com^
@@ -7193,6 +7191,7 @@
 ||apps-blofim.wixstudio.com^
 ||apps-bridge.wixstudio.com^
 ||apps-cantonnetwork.web.app^
+||apps-chnagelly.wixstudio.com^
 ||apps-clash.org^
 ||apps-coentrcker.wixstudio.com^
 ||apps-coin-ext.wixstudio.com^
@@ -8599,7 +8598,6 @@
 ||atlasskateboardingselect.shop^
 ||atlasstationersshop.shop^
 ||atlasswap.io^
-||atlastrustonline.com^
 ||atlasunioncredit.com^
 ||atlaswap.com^
 ||atlaswealthtrustfund.org^
@@ -12330,7 +12328,6 @@
 ||billing-apple.wispy-morning-76f4.workers.dev^
 ||billing-status-check.firebaseapp.com^
 ||billing-status-check.web.app^
-||billing-update-account.com^
 ||billing.arabbooking-com-dubai-desert-safari.webflow.io^
 ||billinghambagsfashion.shop^
 ||billinghambagsshop.shop^
@@ -18864,7 +18861,6 @@
 ||claim-airdrop-token.netlify.app^
 ||claim-airdroproyco.pages.dev^
 ||claim-ajd.netlify.app^
-||claim-alert-verify-esl.cfd^
 ||claim-alienjak.pages.dev^
 ||claim-aliens.pages.dev^
 ||claim-alienx.pages.dev^
@@ -19301,6 +19297,7 @@
 ||claim-x.io^
 ||claim-x67.netlify.app^
 ||claim-x7k.netlify.app^
+||claim-x9.netlify.app^
 ||claim-xanam.com^
 ||claim-xju.netlify.app^
 ||claim-xm.netlify.app^
@@ -19828,6 +19825,7 @@
 ||clickbox-samsung.pages.dev^
 ||clickbusk.com^
 ||clickcompound.com^
+||clickemporium365.top^
 ||clicker-verse-bitcoin-com.pages.dev^
 ||clickersinn.com^
 ||clickfrenzybazaar444.top^
@@ -21252,7 +21250,6 @@
 ||coinecta.app^
 ||coinedsquareloganm.gitbook.io^
 ||coineliteoptions.com^
-||coinelixholdings.live^
 ||coinencypt.pages.dev^
 ||coinetextensionbase.gitbook.io^
 ||coinevi.com^
@@ -23045,6 +23042,7 @@
 ||crescetorea.click^
 ||crescivolta.net^
 ||crescivoltaai.digital^
+||crescivoltaai.net^
 ||cresconex.com^
 ||crese-con-tu-cupo.gamer.free^
 ||crese-pichin-ecuayuda.vercel.app^
@@ -28382,7 +28380,6 @@
 ||dw7-eumhv-g1k5-k8gb-gqc1a0.pages.dev^
 ||dw8gbynj.yachts^
 ||dwaniqueautosales.com^
-||dwclicker.lol^
 ||dwdqwjnd.com^
 ||dweb-evn.pages.dev^
 ||dwell-exclaim.biz^
@@ -29054,6 +29051,7 @@
 ||edgefigurex.sbs^
 ||edgegloballimited.com^
 ||edgehost-whatsapp.com^
+||edgeledger.club^
 ||edgemalaysiaai.com^
 ||edgenode-whatsapp.com^
 ||edgeserv.ru^
@@ -34841,6 +34839,7 @@
 ||flydatfi.pages.dev^
 ||flying-meadow-decb3a08-d4051d6cde91.herokuapp.com^
 ||flying-toaster-2579.vercel.app^
+||flying-tulip.vercel.app^
 ||flyingketaminehorse.top^
 ||flyingmiles.com^
 ||flyingtuilip.com^
@@ -37384,6 +37383,7 @@
 ||ghost32-bifrost.netlify.app^
 ||ghostenterprise.dat.ng^
 ||ghostwallet.pages.dev^
+||ghostwareos.com^
 ||ghostwareos.info^
 ||ghostwhite-bee-623622.hostingersite.com^
 ||ghscy8821l-pxvbmplx-0o7o4g-tr925p.pages.dev^
@@ -38331,7 +38331,6 @@
 ||governance-ondo.com^
 ||governance-peaq.pages.dev^
 ||governance-pendle.com^
-||governance-pendle.guru^
 ||governance-penguinonsol.com^
 ||governance-quant.com^
 ||governance-riverinc.app^
@@ -45642,6 +45641,7 @@
 ||kaarthi0312.github.io^
 ||kaatana.network^
 ||kabak.live^
+||kabcn.com^
 ||kabirkushwaha121-design.github.io^
 ||kaboitshoko.com^
 ||kaboom77casino.site^
@@ -59259,6 +59259,7 @@
 ||msi-afterburner.net^
 ||mskjys.com^
 ||msktmt23.pages.dev^
+||mslives.us^
 ||msmw91kg.pages.dev^
 ||msn-azure-portal.firebaseapp.com^
 ||msn-azure-portal.web.app^
@@ -60847,6 +60848,7 @@
 ||netflix-clone-phi-ruby.vercel.app^
 ||netflix-clone-pi-ruby.vercel.app^
 ||netflix-clone-plum-two.vercel.app^
+||netflix-clone-proj-oosfcji6s-brunofaria93.vercel.app^
 ||netflix-clone-project-by-using-html-and-css.vercel.app^
 ||netflix-clone-project-zeta.vercel.app^
 ||netflix-clone-psi-bice.vercel.app^
@@ -65304,7 +65306,6 @@
 ||paycard-trustwallet.com^
 ||paycard.biz^
 ||paycarteiraonline.lovable.app^
-||paycentavales.co^
 ||paycrown.io^
 ||paydmetrics.com^
 ||payee-review.web.app^
@@ -68101,7 +68102,6 @@
 ||primemarket.ltd^
 ||primemarket.tech^
 ||primemarkettrading.com^
-||primemarkevest.sbs^
 ||primeminingexchange.net^
 ||primenipponai.club^
 ||primenipponai.digital^
@@ -69575,6 +69575,7 @@
 ||pusulabet1965.icu^
 ||pusulabetaktif.icu^
 ||pusulabetgirx.com^
+||pusulabetsite.icu^
 ||pusulabettr.icu^
 ||pusulaonline.com^
 ||put65228.cyou^
@@ -69584,6 +69585,7 @@
 ||putty.ws^
 ||puwiriu.com^
 ||puyaaaaa.github.io^
+||puzgft-643xatso.vercel.app^
 ||puzmp.fun^
 ||puzzlefarm.shareearn3.com^
 ||pv-niedersachsen.de^
@@ -71368,7 +71370,6 @@
 ||rbxgcopy.com^
 ||rbxgenr.netlify.app^
 ||rbxget.cc^
-||rbxgives.vip^
 ||rbxgratos.com^
 ||rbxgroups.co.za^
 ||rbxjade.com^
@@ -73082,7 +73083,6 @@
 ||roby-casino6.com^
 ||robycanada.com^
 ||robycasinologin.fr^
-||rocafi.com^
 ||rocafi.live^
 ||rocavoirival-fr.live^
 ||rocavoirival.live^
@@ -75762,6 +75762,7 @@
 ||service-cloudflare.com^
 ||service-coinbse-coms.daftpage.com^
 ||service-cramm-ca-info.surge.sh^
+||service-credit-agricole-info.surge.sh^
 ||service-en-coinpro-login-web.pages.dev^
 ||service-en-coinpro-web.pages.dev^
 ||service-info-ca.surge.sh^
@@ -75947,7 +75948,6 @@
 ||sfgdgd.github.io^
 ||sfinks.biz^
 ||sfinkssz.biz^
-||sfinmgov.club^
 ||sfpidn.vip^
 ||sfqai.net^
 ||sfr.hwf.temporary.site^
@@ -76235,6 +76235,7 @@
 ||shipments-opensea.idcapital.top^
 ||shippingagreementdocuslgn.appwrite.network^
 ||shippingcontinental.com^
+||shirim.co.il^
 ||shirisha200610.github.io^
 ||shiro1x210.github.io^
 ||shirosan313.github.io^
@@ -79675,6 +79676,7 @@
 ||spx55k-cointelegraph.com^
 ||spx66x.icu^
 ||spx80k-centurylink.com^
+||spx80k-fxempire.com^
 ||spx80k.com^
 ||spx81k.icu^
 ||spx85k.com^
@@ -79942,6 +79944,7 @@
 ||sso-ledger-live-eng.pages.dev^
 ||sso-ledger-live-strt-ledger-support-cdn.typedream.app^
 ||sso-ledger-live.pages.dev^
+||sso-ledger-livee.pages.dev^
 ||sso-ledgr-com-strt-io.pages.dev^
 ||sso-ledgr-live-io-en.pages.dev^
 ||sso-ledgr-live-wallt-us.pages.dev^
@@ -83226,6 +83229,7 @@
 ||swift-windows-102694.framer.app^
 ||swift4claim.com^
 ||swiftaccesstrust.com^
+||swiftauthapps.pages.dev^
 ||swiftbaykoryn-engine.com^
 ||swiftbusinesspay.net^
 ||swiftcasino-ca.com^
@@ -89212,7 +89216,6 @@
 ||ultrahqfx.com^
 ||ultramegaslots.com^
 ||ultraneural-smartsystem.web.app^
-||ultraprofitsfx.live^
 ||ultraprosavers.online^
 ||ultraquantumsecure.pages.dev^
 ||ultrascaliingsolana.pages.dev^
@@ -89892,6 +89895,7 @@
 ||uphold-login-een.pages.dev^
 ||uphold-login-en.blogspot.al^
 ||uphold-login-en.blogspot.ba^
+||uphold-login-en.blogspot.be^
 ||uphold-login-en.blogspot.in^
 ||uphold-login-en.blogspot.mx^
 ||uphold-login-en.blogspot.pt^
@@ -92606,7 +92610,6 @@
 ||vlcmediaplayer.cn^
 ||vlcmp.ru^
 ||vlf.huo.mybluehost.me^
-||vlidenaw.webcindario.com^
 ||vlnakapitisk.digital^
 ||vlodrome.finance^
 ||vlodsad.firebaseapp.com^
@@ -93640,6 +93643,7 @@
 ||walletexo-us.pages.dev^
 ||walletfaq-trzor-en-us.typedream.app^
 ||walletflower.fun^
+||walletflux.site^
 ||walletgenerator.net^
 ||walletgfix.pages.dev^
 ||walletgo-demo-nextjs.vercel.app^
@@ -93855,7 +93859,6 @@
 ||watchoor.icu^
 ||watchpumpfun.live^
 ||watchsportslive.cc^
-||watchstreamer.live^
 ||watchtrendz.us^
 ||water-3pl.pages.dev^
 ||water-whitelisting.pages.dev^
@@ -95608,7 +95611,6 @@
 ||winrate-tinggi.integrityattahoe.pro^
 ||winreef.com^
 ||winrolls.com^
-||winroulix.com^
 ||winryx.com^
 ||wins-bam.pages.dev^
 ||winscpp.cn^
@@ -97782,7 +97784,6 @@
 ||xesbbv.shop^
 ||xetwin.com^
 ||xetyuiomnxcewat.vercel.app^
-||xever.bet^
 ||xevest.com^
 ||xevorte.com^
 ||xexchanger.pages.dev^
@@ -98340,7 +98341,6 @@
 ||xp-lido.com^
 ||xpa8.top^
 ||xpage-meta.com^
-||xpartlive.com^
 ||xpelfq.com^
 ||xpereans.com^
 ||xpertoptiontrade.com^
