@@ -1,4 +1,4 @@
-! BlockTide 2027-01-01T19:51:35Z - https://github.com/DKadji/blocktide
+! BlockTide 2027-01-02T06:09:47Z - https://github.com/DKadji/blocktide
 ||browsercdn.com^
 ||dockstoregateway.org^
 ||setuppdfsoft.com^
@@ -6830,7 +6830,6 @@
 ||app.biaresgateclientes.pro^
 ||app.binance-hub.pro^
 ||app.bitcoinprogwallet.com^
-||app.bitkua.com^
 ||app.bitpie-blockchain.com^
 ||app.bleap.cam^
 ||app.blueoakfirm.com^
@@ -36787,6 +36786,7 @@
 ||geoues.com^
 ||gepofex.com^
 ||gerainokos.my.id^
+||geralpt.com^
 ||gerauplopu.lovable.app^
 ||geravomo.com^
 ||gerawin.com^
@@ -53373,7 +53373,6 @@
 ||longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id^
 ||longjichen.pages.dev^
 ||longrrbx.blogspot.com^
-||longtrum.providers.top^
 ||lonixplay.com^
 ||lonjasantamarta.com^
 ||lonvizo.shop^
@@ -90555,6 +90554,7 @@
 ||usdcdrainer.pages.dev^
 ||usdcelite.cyou^
 ||usdcelite.org^
+||usdcerc.net^
 ||usdcethh.online^
 ||usdcethh.site^
 ||usdcethh.xyz^

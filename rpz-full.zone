@@ -1,6 +1,6 @@
-; BlockTide 2027-01-01T19:51:35Z - https://github.com/DKadji/blocktide
+; BlockTide 2027-01-02T06:09:47Z - https://github.com/DKadji/blocktide
 $TTL 300
-@ IN SOA localhost. hostmaster.localhost. 2027010119 3600 600 604800 300
+@ IN SOA localhost. hostmaster.localhost. 2027010206 3600 600 604800 300
 @ IN NS localhost.
 browsercdn.com CNAME .
 *.browsercdn.com CNAME .
@@ -13664,8 +13664,6 @@ app.binance-hub.pro CNAME .
 *.app.binance-hub.pro CNAME .
 app.bitcoinprogwallet.com CNAME .
 *.app.bitcoinprogwallet.com CNAME .
-app.bitkua.com CNAME .
-*.app.bitkua.com CNAME .
 app.bitpie-blockchain.com CNAME .
 *.app.bitpie-blockchain.com CNAME .
 app.bleap.cam CNAME .
@@ -73578,6 +73576,8 @@ gepofex.com CNAME .
 *.gepofex.com CNAME .
 gerainokos.my.id CNAME .
 *.gerainokos.my.id CNAME .
+geralpt.com CNAME .
+*.geralpt.com CNAME .
 gerauplopu.lovable.app CNAME .
 *.gerauplopu.lovable.app CNAME .
 geravomo.com CNAME .
@@ -106750,8 +106750,6 @@ longjichen.pages.dev CNAME .
 *.longjichen.pages.dev CNAME .
 longrrbx.blogspot.com CNAME .
 *.longrrbx.blogspot.com CNAME .
-longtrum.providers.top CNAME .
-*.longtrum.providers.top CNAME .
 lonixplay.com CNAME .
 *.lonixplay.com CNAME .
 lonjasantamarta.com CNAME .
@@ -181114,6 +181112,8 @@ usdcelite.cyou CNAME .
 *.usdcelite.cyou CNAME .
 usdcelite.org CNAME .
 *.usdcelite.org CNAME .
+usdcerc.net CNAME .
+*.usdcerc.net CNAME .
 usdcethh.online CNAME .
 *.usdcethh.online CNAME .
 usdcethh.site CNAME .

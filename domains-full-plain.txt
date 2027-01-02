@@ -6829,7 +6829,6 @@ app.bdagsparks.network
 app.biaresgateclientes.pro
 app.binance-hub.pro
 app.bitcoinprogwallet.com
-app.bitkua.com
 app.bitpie-blockchain.com
 app.bleap.cam
 app.blueoakfirm.com
@@ -36786,6 +36785,7 @@ geoterraapp.com
 geoues.com
 gepofex.com
 gerainokos.my.id
+geralpt.com
 gerauplopu.lovable.app
 geravomo.com
 gerawin.com
@@ -53372,7 +53372,6 @@ longfu88.guru
 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 longjichen.pages.dev
 longrrbx.blogspot.com
-longtrum.providers.top
 lonixplay.com
 lonjasantamarta.com
 lonvizo.shop
@@ -90554,6 +90553,7 @@ usdccs.de
 usdcdrainer.pages.dev
 usdcelite.cyou
 usdcelite.org
+usdcerc.net
 usdcethh.online
 usdcethh.site
 usdcethh.xyz

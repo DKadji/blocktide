@@ -1,4 +1,4 @@
-# BlockTide 2027-01-01T19:51:35Z - https://github.com/DKadji/blocktide
+# BlockTide 2027-01-02T06:09:47Z - https://github.com/DKadji/blocktide
 0.0.0.0 browsercdn.com
 0.0.0.0 dockstoregateway.org
 0.0.0.0 setuppdfsoft.com
@@ -6830,7 +6830,6 @@
 0.0.0.0 app.biaresgateclientes.pro
 0.0.0.0 app.binance-hub.pro
 0.0.0.0 app.bitcoinprogwallet.com
-0.0.0.0 app.bitkua.com
 0.0.0.0 app.bitpie-blockchain.com
 0.0.0.0 app.bleap.cam
 0.0.0.0 app.blueoakfirm.com
@@ -36787,6 +36786,7 @@
 0.0.0.0 geoues.com
 0.0.0.0 gepofex.com
 0.0.0.0 gerainokos.my.id
+0.0.0.0 geralpt.com
 0.0.0.0 gerauplopu.lovable.app
 0.0.0.0 geravomo.com
 0.0.0.0 gerawin.com
@@ -53373,7 +53373,6 @@
 0.0.0.0 longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 0.0.0.0 longjichen.pages.dev
 0.0.0.0 longrrbx.blogspot.com
-0.0.0.0 longtrum.providers.top
 0.0.0.0 lonixplay.com
 0.0.0.0 lonjasantamarta.com
 0.0.0.0 lonvizo.shop
@@ -90555,6 +90554,7 @@
 0.0.0.0 usdcdrainer.pages.dev
 0.0.0.0 usdcelite.cyou
 0.0.0.0 usdcelite.org
+0.0.0.0 usdcerc.net
 0.0.0.0 usdcethh.online
 0.0.0.0 usdcethh.site
 0.0.0.0 usdcethh.xyz
